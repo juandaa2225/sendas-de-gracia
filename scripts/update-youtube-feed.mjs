@@ -37,7 +37,7 @@ const parseFeed = (xml) => {
         published: getTag(entry, "published"),
         updated: getTag(entry, "updated"),
         description: getTag(entry, "media:description").replace(/\s+/g, " ").trim(),
-        channelTitle: "Comunidad de Gracia Envigado",
+        channelTitle: "Sendas de Gracia - Iglesia Bíblica",
       };
     })
     .filter((video) => video.videoId && video.title)
@@ -47,7 +47,7 @@ const parseFeed = (xml) => {
 const metadata = {
   source: "youtube-rss",
   channelId: CHANNEL_ID,
-  channelUrl: "https://www.youtube.com/@comunidaddegraciaenvigado4810",
+  channelUrl: "https://www.youtube.com/@sendasdegracia-ib",
 };
 
 const writeFeed = async (videos) => {

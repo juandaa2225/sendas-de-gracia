@@ -394,7 +394,7 @@ const renderSermons = (container, sermons) => {
   const selected = sermons.slice(0, limit);
 
   if (!selected.length) {
-    container.innerHTML = `<p class="sermon-empty">${container.dataset.empty || "No hay predicaciones disponibles."} <a href="https://www.youtube.com/@comunidaddegraciaenvigado4810" target="_blank" rel="noreferrer">Abrir canal.</a></p>`;
+    container.innerHTML = `<p class="sermon-empty">${container.dataset.empty || "No hay predicaciones disponibles."} <a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Abrir canal.</a></p>`;
     return;
   }
 
