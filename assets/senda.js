@@ -1,50 +1,6 @@
-// Portada y recorrido del domingo. Sin JavaScript, todo el contenido sigue visible.
+// Portada y recorrido del domingo. Se carga después de site.js, del que usa `sinMovimiento` y `acotar`.
 {
-  const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const limitar = (n, min = 0, max = 1) => Math.min(max, Math.max(min, n));
-
-  /* Encabezado: transparente sobre la portada, sólido al avanzar. */
-  const encabezado = document.querySelector(".site-header");
   const portada = document.querySelector(".portada");
-  const alternarEncabezado = () =>
-    encabezado.classList.toggle("is-solid", window.scrollY > 160);
-
-  /* Próximo culto: domingo, 10:30 a. m. a 12:30 p. m., hora de Colombia (UTC-5 todo el año). */
-  const MIN = 60000;
-  const DIA = 1440 * MIN;
-  const DESFASE = 300 * MIN;
-
-  const proximoCulto = (ahora) => {
-    const local = new Date(ahora - DESFASE);
-    const medianoche = Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate());
-    let inicio = medianoche + ((7 - local.getUTCDay()) % 7) * DIA + 630 * MIN + DESFASE;
-    if (ahora >= inicio + 120 * MIN) inicio += 7 * DIA;
-    return inicio;
-  };
-
-  const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
-
-  const pintarReunion = () => {
-    const ahora = Date.now();
-    const inicio = proximoCulto(ahora);
-    const fecha = new Intl.DateTimeFormat("es-CO", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Bogota" })
-      .format(inicio)
-      .replace(",", "");
-    const minutos = Math.ceil((inicio - ahora) / MIN);
-    const dias = Math.floor(minutos / 1440);
-    const horas = Math.floor((minutos % 1440) / 60);
-    let faltan = "Estamos reunidos en este momento";
-    if (minutos > 0) {
-      const partes = dias
-        ? [plural(dias, "día", "días"), horas && plural(horas, "hora", "horas")]
-        : [horas && plural(horas, "hora", "horas"), minutos % 60 && plural(minutos % 60, "minuto", "minutos")];
-      faltan = `Faltan ${partes.filter(Boolean).join(" y ")}`.replace(/^Faltan (1 \S+)$/, "Falta $1");
-    }
-    document.querySelector("[data-fecha]").textContent = fecha[0].toUpperCase() + fecha.slice(1);
-    document.querySelector("[data-faltan]").textContent = faltan;
-  };
-  pintarReunion();
-  setInterval(pintarReunion, 30000);
 
   /* Portada: lámpara que sigue el cursor y destellos que recorren las hojas del emblema. */
   const luz = portada.querySelector(".portada-luz");
@@ -129,7 +85,7 @@
   };
 
   medirPortada();
-  if (!quieto) {
+  if (!sinMovimiento) {
     portada.addEventListener("pointermove", (e) => {
       if (e.pointerType === "touch") return;
       conCursor = true;
@@ -196,7 +152,7 @@
     const arriba = domingo.getBoundingClientRect().top;
     const movil = window.innerWidth <= 820;
     const mira = alto * (movil ? 0.72 : 0.6);
-    const y = quieto ? Infinity : mira - arriba;
+    const y = sinMovimiento ? Infinity : mira - arriba;
     const i = puntos.findIndex((p) => p.y >= y);
     const p = puntos[i < 0 ? puntos.length - 1 : i];
     trazo.style.strokeDashoffset = largo - p.l;
@@ -215,11 +171,10 @@
       escenas.forEach((f, n) => f.classList.toggle("is-vista", n <= nueva));
     }
 
-    if (!quieto) {
-      const salida = limitar(window.scrollY / portada.offsetHeight);
+    if (!sinMovimiento) {
+      const salida = acotar(window.scrollY / portada.offsetHeight);
       foto.style.transform = `translate3d(0, ${salida * -7}%, 0)`;
     }
-    alternarEncabezado();
   };
 
   let pendiente = 0;

@@ -1,81 +1,8 @@
 /* "La senda": portada y recorrido del domingo. */
 
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-weight: 500 700;
-  font-display: swap;
-  src: url("fonts/cormorant-garamond.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url("fonts/cormorant-garamond-italic.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: Cinzel;
-  font-weight: 400 600;
-  font-display: swap;
-  src: url("fonts/cinzel.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: Inter;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("fonts/inter.woff2") format("woff2");
-}
-
 :root {
-  --gold-light: #e8cf94;
-  --curva: cubic-bezier(0.22, 0.8, 0.24, 1);
-  --margen: clamp(20px, 5vw, 72px);
   /* Eje vertical que comparten el emblema de la portada y la senda dorada. */
   --eje: 52vw;
-}
-
-/* ---------- Encabezado sobre la portada ---------- */
-
-.con-portada .site-header {
-  position: fixed;
-  inset: 0 0 auto;
-  background: transparent;
-  border-color: transparent;
-  backdrop-filter: none;
-  transition: background-color 400ms ease, border-color 400ms ease;
-}
-
-.con-portada .site-header.is-solid {
-  background: rgba(16, 37, 27, 0.985);
-  border-color: rgba(232, 207, 148, 0.22);
-}
-
-.con-portada .site-header.menu-open {
-  background: var(--ivory);
-}
-
-.con-portada .site-header:not(.menu-open) :is(.brand-title, .brand-subtitle, .nav-toggle, .site-nav > a, .nav-dropdown-toggle) {
-  color: var(--ivory);
-}
-
-.con-portada .site-header:not(.menu-open) :is(.site-nav > a, .nav-dropdown-toggle):hover {
-  color: var(--gold-light);
-}
-
-.con-portada .site-header:not(.menu-open) .nav-toggle {
-  background: rgba(16, 37, 27, 0.4);
-  border-color: rgba(247, 243, 234, 0.4);
-}
-
-.con-portada .site-header:not(.menu-open) .brand-logo {
-  content: url("icons/logo_marfil_dorado.svg");
-}
-
-.con-portada .header-cta {
-  color: var(--forest-deep);
 }
 
 /* ---------- Portada ---------- */
@@ -193,7 +120,7 @@
 .portada-lema {
   max-width: 17.5em;
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--serif);
   font-size: clamp(22px, 1.9vw, 30px);
   font-weight: 500;
   line-height: 1.22;
@@ -201,21 +128,6 @@
 
 .portada .actions {
   margin-top: 32px;
-}
-
-.portada .btn,
-.domingo .btn {
-  min-height: 50px;
-  padding: 14px 26px;
-  font-size: 13px;
-  letter-spacing: 0.04em;
-  text-transform: none;
-}
-
-.portada .btn-primary,
-.domingo .btn-primary {
-  background: var(--gold);
-  color: var(--forest-deep);
 }
 
 .portada-reunion {
@@ -232,7 +144,7 @@
 
 .portada-reunion strong {
   display: block;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--serif);
   font-size: clamp(26px, 2.3vw, 36px);
   font-weight: 600;
   line-height: 1.15;
@@ -260,7 +172,7 @@
 }
 
 .domingo[data-hora="1"] {
-  --fondo: #1d4034;
+  --fondo: #173329;
 }
 
 .domingo[data-hora="2"] {
@@ -287,7 +199,7 @@
 .domingo-lampara blockquote {
   max-width: min(12.5em, 100%);
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--serif);
   font-size: clamp(40px, 5vw, 80px);
   font-style: italic;
   font-weight: 500;
@@ -303,7 +215,7 @@
   display: block;
   margin-top: 22px;
   color: var(--acento);
-  font-family: Inter, Arial, sans-serif;
+  font-family: var(--sans);
   font-size: 16px;
   font-style: normal;
 }
@@ -374,7 +286,7 @@
 
 .domingo-paradas time {
   color: var(--acento);
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--serif);
   font-size: clamp(84px, 11vw, 184px);
   font-variant-numeric: lining-nums tabular-nums;
   font-weight: 500;
@@ -384,7 +296,7 @@
 
 .domingo-paradas h3 {
   margin: 18px 0 12px;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--serif);
   font-size: clamp(32px, 3vw, 48px);
   font-weight: 600;
   line-height: 1.05;
@@ -398,11 +310,6 @@
 
 .domingo-paradas .actions {
   margin-top: 28px;
-}
-
-.domingo .btn-outline {
-  border-color: currentColor;
-  color: inherit;
 }
 
 .domingo-senda {
@@ -439,15 +346,17 @@
   position: relative;
   display: flex;
   flex-wrap: wrap;
+  align-items: end;
   justify-content: space-between;
-  gap: 8px 40px;
-  padding: 26px var(--margen);
+  gap: 14px 40px;
+  padding: 44px var(--margen);
   background: var(--forest);
   color: var(--ivory);
 }
 
-.domingo-miercoles p {
-  margin: 0;
+.domingo-miercoles strong {
+  display: block;
+  font: 500 clamp(26px, 2.6vw, 40px) / 1.1 var(--serif);
 }
 
 /* ---------- Entrada ---------- */
@@ -599,7 +508,7 @@
   }
 
   .domingo-escena {
-    top: 68px;
+    top: var(--cabeza);
     height: 40svh;
     z-index: 1;
   }
@@ -623,10 +532,14 @@
   }
 }
 
-.solo-lector {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
+
+@media (max-width: 359px) {
+  .portada-foto img {
+    object-position: 50% 0;
+    transform-origin: 50% 0;
+  }
+
+  .portada h1 {
+    font-size: 38px;
+  }
 }

@@ -3,41 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Predicaciones recientes de Sendas de Gracia desde el canal actual de YouTube." />
     <title>Predicaciones · Sendas de Gracia</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="../assets/logos/verde.png" type="image/png" />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260611-whatsapp" />
+    <meta name="description" content="Predicaciones expositivas de Sendas de Gracia: el mensaje más reciente y un archivo para buscar por libro de la Biblia, tema o predicador." />
+    <meta property="og:title" content="Predicaciones · Sendas de Gracia" />
+    <meta property="og:description" content="Predicaciones expositivas de Sendas de Gracia: el mensaje más reciente y un archivo para buscar por libro de la Biblia, tema o predicador." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta name="theme-color" content="#10251b" />
+    <link rel="icon" href="../assets/icons/logo-verde.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=senda-1" />
   </head>
   <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
     <header class="site-header">
-      <a class="brand" href="../" aria-label="Sendas de Gracia"><img src="../assets/logos/verde.png" alt="" class="brand-logo" width="54" height="54" /><span class="brand-lockup"><span class="brand-subtitle">Iglesia Bíblica</span><span class="brand-title"><span>Sendas</span><span class="brand-title-small">de</span><span>Gracia</span></span></span></a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">☰</button>
-      <nav class="site-nav" aria-label="Navegación principal"><div class="nav-dropdown nav-dropdown-link"><a class="nav-dropdown-toggle" href="../nosotros/">Nosotros</a><div class="nav-dropdown-menu"><a href="../nosotros/#distintivos">Distintivos</a><a href="../recursos/declaracion-doctrinal/">Declaración doctrinal</a></div></div><a aria-current="page" href="../predicaciones/">Predicaciones</a><a href="../ministerios/">Ministerios</a><div class="nav-dropdown"><button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Recursos</button><div class="nav-dropdown-menu"><a href="../recursos/blog/">Blog</a></div></div><a href="../visitanos/">Visítanos</a></nav>
-      <a class="header-cta" href="../visitanos/">Planifica tu visita</a>
+      <a class="brand" href="../">
+        <img src="../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <div class="nav-grupo">
+          <a href="../nosotros/">Nosotros</a>
+          <div>
+            <a href="../nosotros/#distintivos">Distintivos</a>
+            <a href="../recursos/declaracion-doctrinal/">Declaración doctrinal</a>
+          </div>
+        </div>
+        <a href="../predicaciones/" aria-current="page">Predicaciones</a>
+        <a href="../ministerios/">Ministerios</a>
+        <a href="../recursos/">Recursos</a>
+        <a href="../visitanos/">Visítanos</a>
+      </nav>
+      <a class="btn" href="../visitanos/">Planifica tu visita</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
     </header>
-    <main>
-      <section class="page-hero compact">
-        <p class="kicker">Predicaciones</p>
-        <h1>La Palabra expuesta para conocer y servir a Dios.</h1>
-        <p>Los mensajes se ordenan automáticamente desde el canal actual de YouTube, mostrando primero el último publicado.</p>
+
+    <main id="contenido">
+      <section class="cabecera sobre-verde">
+        <figure class="cabecera-foto aura"><img src="../assets/images/web/predicacion-800.webp" srcset="../assets/images/web/predicacion-800.webp 800w, ../assets/images/web/predicacion-1600.webp 1600w" sizes="100vw" alt="Exposición bíblica desde el púlpito de Sendas de Gracia" width="1600" height="900" fetchpriority="high" style="object-position: 12% 50%" /></figure>
+        <svg class="cabecera-filo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="filo-ancho"><path d="M42 0C41 40 36 66 0 100" /><path d="M39 0C38 38 32 63 -5 96" /></g><g class="filo-movil"><path d="M0 100C30 80 70 72 100 70" /><path d="M0 104C30 84 70 76 100 74" /></g></svg>
+        <h1>La Palabra expuesta para conocer y servir a Dios</h1>
+        <p class="entrada">Escucha el mensaje más reciente o busca por libro de la Biblia, tema o predicador.</p>
+        <div class="actions"><a class="btn btn-linea" href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Abrir el canal de YouTube</a></div>
       </section>
-      <section class="section">
-        <figure class="editorial-photo predication">
-          <img src="../assets/images/predica2.jpeg" alt="Exposición bíblica desde el púlpito de Sendas de Gracia" width="1920" height="1080" loading="lazy" />
-        </figure>
-        <div class="section-heading row-heading">
-          <div><p class="kicker">Archivo reciente</p><h2>Mensajes recientes</h2></div>
-          <a class="btn btn-outline" href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Abrir canal</a>
-        </div>
-        <div class="sermon-list" data-sermons-list data-limit="8" data-empty="No se pudieron cargar las predicaciones recientes. Puedes abrir el canal en YouTube.">
-          <p class="sermon-empty"><a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Visita nuestro canal para escuchar las predicaciones recientes.</a></p>
-        </div>
+
+      <section class="bloque sobre-verde" style="padding-top: 72px" aria-labelledby="reciente-titulo">
+        <h2 id="reciente-titulo" data-revela>Mensaje más reciente</h2>
+        <div class="estreno"><p><a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Escucha las predicaciones recientes en nuestro canal de YouTube.</a></p></div>
+      </section>
+
+      <section class="bloque" aria-labelledby="archivo-titulo">
+        <h2 id="archivo-titulo" data-revela>Mensajes anteriores</h2>
+        <form class="buscador" role="search" hidden>
+          <label for="buscar-texto">Buscar <input type="search" id="buscar-texto" name="texto" placeholder="Gracia, Efesios 4, oración" autocomplete="off" /></label>
+          <label for="buscar-libro">Libro <select id="buscar-libro" name="libro"><option value="">Todos</option></select></label>
+          <label for="buscar-predicador">Predicador <select id="buscar-predicador" name="predicador"><option value="">Todos</option></select></label>
+        </form>
+        <p class="buscador-total" role="status"></p>
+        <div class="mensajes"></div>
+        <div class="mas"><button class="btn btn-linea" type="button" hidden>Ver más mensajes</button></div>
       </section>
     </main>
-    <footer class="site-footer"><img src="../assets/logos/marfil_texto.png" alt="Sendas de Gracia, Iglesia Bíblica" class="footer-brand" width="170" height="168" /><nav><a href="../">Inicio</a><a href="../nosotros/">Nosotros</a><a href="../visitanos/">Visítanos</a></nav></footer>
-    <script src="../assets/site.js?v=20261226-canal" defer></script>
+
+    <footer class="site-footer">
+      <a class="brand" href="../">
+        <img src="../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav aria-label="Enlaces del pie">
+        <a href="../nosotros/">Nosotros</a>
+        <a href="../predicaciones/">Predicaciones</a>
+        <a href="../ministerios/">Ministerios</a>
+        <a href="../recursos/">Recursos</a>
+        <a href="../visitanos/">Visítanos</a>
+      </nav>
+      <address>
+        <span>Domingos, 10:30&nbsp;a.&nbsp;m.</span>
+        <span>Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia</span>
+        <a href="https://wa.me/573502152394?text=Hola%2C%20estoy%20interesado%20en%20asistir%20a%20una%20reuni%C3%B3n%20de%20Sendas%20de%20Gracia.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noreferrer">WhatsApp +57 350 215 2394</a>
+        <a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Canal de YouTube</a>
+      </address>
+    </footer>
+
+    <script src="../assets/site.js?v=senda-1" defer></script>
   </body>
 </html>
