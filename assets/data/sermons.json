@@ -1,128 +1,676 @@
 {
-  "source": "youtube-rss",
   "channelId": "UC0b_oVYLc5l6g6Vf7PV1O3A",
-  "channelUrl": "https://www.youtube.com/@sendasdegracia-ib",
-  "generatedAt": "2026-12-26T22:53:13.254Z",
+  "generatedAt": "2026-12-27T00:26:07.593Z",
   "videos": [
     {
       "videoId": "CW8yK3Hzgtg",
-      "title": "Motivos de sobra para celebrar | Exposición temática | Johan Alvarino",
-      "url": "https://www.youtube.com/watch?v=CW8yK3Hzgtg",
-      "thumbnail": "https://i4.ytimg.com/vi/CW8yK3Hzgtg/hqdefault.jpg",
+      "title": "Motivos de sobra para celebrar",
+      "passage": "Levítico 23:1-4",
+      "book": "Levítico",
+      "preacher": "Johan Alvarino",
       "published": "2026-12-18T04:23:49+00:00",
-      "updated": "2026-12-18T04:52:28+00:00",
-      "description": "¿Tienes motivos para celebrar? Israel tenía un calendario lleno de fiestas: liberación, provisión, perdón, cuidado, descanso y libertad. Y todas tenían algo en común: Dios era el centro. En el sermón «Motivos de sobra para celebrar» (Levítico 23:1-4), veremos tres verdades: * El cielo cuenta la fidelidad de Dios. * El Creador nos convoca a sus fiestas. * Cristo cumple todo lo que las fiestas anunciaban.",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:08:35",
+      "description": "¿Tienes motivos para celebrar? Israel tenía un calendario lleno de fiestas: liberación, provisión, perdón, cuidado, descanso y libertad. Y todas tenían algo en común: Dios era el centro. En el sermón «Motivos de sobra para celebrar» (Levítico 23:1-4), veremos tres verdades: * El cielo cuenta la fidelidad de Dios. * El Creador nos convoca a sus fiestas. * Cristo cumple todo lo que las fiestas anunciaban."
     },
     {
       "videoId": "fq4kmos4NSQ",
-      "title": "Cuánto te esfuerzas por crecer | Filipenses 3: 12 - 16 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=fq4kmos4NSQ",
-      "thumbnail": "https://i3.ytimg.com/vi/fq4kmos4NSQ/hqdefault.jpg",
+      "title": "Cuánto te esfuerzas por crecer",
+      "passage": "Filipenses 3:12-16",
+      "book": "Filipenses",
+      "preacher": "David González",
       "published": "2026-12-08T16:09:10+00:00",
-      "updated": "2026-12-08T16:29:30+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:11:52",
+      "description": ""
     },
     {
       "videoId": "rpKnF69_u1c",
-      "title": "Guerra bajo Control | Apocalipsis 6: 3 - 4 | Johan Alvarino",
-      "url": "https://www.youtube.com/watch?v=rpKnF69_u1c",
-      "thumbnail": "https://i3.ytimg.com/vi/rpKnF69_u1c/hqdefault.jpg",
+      "title": "Guerra bajo Control",
+      "passage": "Apocalipsis 6:3-4",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
       "published": "2026-12-03T16:49:32+00:00",
-      "updated": "2026-12-03T16:49:33+00:00",
-      "description": "¿Puede una guerra escapar del control de Dios? Cuando las naciones se enfrentan, la paz desaparece y la violencia se extiende, ¿quién gobierna realmente sobre los acontecimientos de la historia? En Apocalipsis 6:3-4, la apertura del segundo sello nos revela una verdad que desafía nuestra manera de entender la guerra: incluso los acontecimientos más violentos permanecen bajo la autoridad soberana de Dios. Acompáñanos a descubrir cómo esta verdad debe fortalecer nuestra confianza en el Señor y llevarnos a descansar en su soberanía y compasión. GUERRA BAJO CONTROL Serie: Cuando el Cordero abra los sellos | Apocalipsis 6:3-4",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:00:53",
+      "description": "¿Puede una guerra escapar del control de Dios? Cuando las naciones se enfrentan, la paz desaparece y la violencia se extiende, ¿quién gobierna realmente sobre los acontecimientos de la historia? En Apocalipsis 6:3-4, la apertura del segundo sello nos revela una verdad que desafía nuestra manera de entender la guerra: incluso los acontecimientos más violentos permanecen bajo la autoridad soberana de Dios. Acompáñanos a descubrir cómo esta verdad debe fortalecer nuestra confianza en el Señor y llevarnos a descansar en su soberanía y compasión. GUERRA BAJO CONTROL Serie: Cuando el Cordero abra los sellos | Apocalipsis 6:3-4"
     },
     {
       "videoId": "5gFvK_UBqJ4",
-      "title": "El resultado de ser enseñado por el Padre | Juan 6: 40 - 47 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=5gFvK_UBqJ4",
-      "thumbnail": "https://i2.ytimg.com/vi/5gFvK_UBqJ4/hqdefault.jpg",
+      "title": "El resultado de ser enseñado por el Padre",
+      "passage": "Juan 6:40-47",
+      "book": "Juan",
+      "preacher": "David González",
       "published": "2026-11-24T14:20:58+00:00",
-      "updated": "2026-11-24T14:20:59+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:23:38",
+      "description": ""
     },
     {
       "videoId": "o4YJUh0JQqw",
-      "title": "El peligro de amarse a sí mismo | Escrituras seleccionadas | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=o4YJUh0JQqw",
-      "thumbnail": "https://i4.ytimg.com/vi/o4YJUh0JQqw/hqdefault.jpg",
+      "title": "El peligro de amarse a sí mismo",
+      "passage": "Escrituras seleccionadas",
+      "book": "",
+      "preacher": "David González",
       "published": "2026-11-18T04:38:08+00:00",
-      "updated": "2026-12-18T14:41:41+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "52:11",
+      "description": ""
     },
     {
       "videoId": "Psi8qjgUIOk",
-      "title": "La fragilidad de una paz sin justicia | Apocalipsis 6: 1 - 2 | Johan Alvarino",
-      "url": "https://www.youtube.com/watch?v=Psi8qjgUIOk",
-      "thumbnail": "https://i1.ytimg.com/vi/Psi8qjgUIOk/hqdefault.jpg",
+      "title": "La fragilidad de una paz sin justicia",
+      "passage": "Apocalipsis 6:1-2",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
       "published": "2026-11-04T04:52:53+00:00",
-      "updated": "2026-12-20T14:50:48+00:00",
-      "description": "¿Puede existir una paz que, en lugar de ser una bendición, encubra el engaño? En Apocalipsis 6:1–2, la apertura del primer sello nos presenta a un jinete que sale conquistando bajo una aparente victoria. Pero ¿quién representa y qué significa su avance? En este sermón examinamos cómo una aparente paz puede ocultar una conquista engañosa y por qué no debemos confundir la estabilidad temporal con la justicia verdadera. Sobre todo, descubrimos que la historia no está fuera del control de Jesucristo: el Cordero es quien abre los sellos y gobierna los acontecimientos. Nuestra esperanza no está en las promesas de paz de este mundo, sino en la victoria justa y definitiva de Cristo.",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:02:12",
+      "description": "¿Puede existir una paz que, en lugar de ser una bendición, encubra el engaño? En Apocalipsis 6:1–2, la apertura del primer sello nos presenta a un jinete que sale conquistando bajo una aparente victoria. Pero ¿quién representa y qué significa su avance? En este sermón examinamos cómo una aparente paz puede ocultar una conquista engañosa y por qué no debemos confundir la estabilidad temporal con la justicia verdadera. Sobre todo, descubrimos que la historia no está fuera del control de Jesucristo: el Cordero es quien abre los sellos y gobierna los acontecimientos. Nuestra esperanza no está en las promesas de paz de este mundo, sino en la victoria justa y definitiva de Cristo."
     },
     {
       "videoId": "lUhNTavmE94",
-      "title": "\"Yo Soy\" el pan de vida | Juan 6: 35 - 40 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=lUhNTavmE94",
-      "thumbnail": "https://i1.ytimg.com/vi/lUhNTavmE94/hqdefault.jpg",
+      "title": "\"Yo Soy\" el pan de vida",
+      "passage": "Juan 6:35-40",
+      "book": "Juan",
+      "preacher": "David González",
       "published": "2026-10-25T04:20:02+00:00",
-      "updated": "2026-12-20T14:53:20+00:00",
-      "description": "Los judíos esperaban un Mesías que respondiera a sus expectativas de grandeza y poder, pero no reconocieron a Jesús como el Cristo. Juan 6:35-40 nos revela que la salvación no depende de las expectativas humanas, sino de la obra soberana de Dios: el Padre escoge, Cristo satisface nuestra necesidad espiritual, preserva a los suyos y los invita a venir a Él. En este sermón, descubriremos cuatro razones por las que recibimos la salvación de Dios: 1. Cristo sacia: Él es el pan de vida que satisface nuestra hambre espiritual. 2. Dios escoge: La salvación tiene su origen en la voluntad soberana del Padre. 3. Cristo preserva: Jesús guarda a los suyos y promete resucitarlos en el día final. 4. Cristo invita: Todo aquel que viene a Él encuentra vida y no será echado fuera. Acompáñanos a profundizar en la obra de Dios en nuestra salvación y en la suficiencia de Jesucristo, quien da vida eterna a los que el Padre le ha dado.",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:08:15",
+      "description": "Los judíos esperaban un Mesías que respondiera a sus expectativas de grandeza y poder, pero no reconocieron a Jesús como el Cristo. Juan 6:35-40 nos revela que la salvación no depende de las expectativas humanas, sino de la obra soberana de Dios: el Padre escoge, Cristo satisface nuestra necesidad espiritual, preserva a los suyos y los invita a venir a Él. En este sermón, descubriremos cuatro razones por las que recibimos la salvación de Dios: 1. Cristo sacia: Él es el pan de vida que satisface nuestra hambre espiritual. 2. Dios escoge: La salvación tiene su origen en la voluntad soberana del Padre. 3. Cristo preserva: Jesús guarda a los suyos y promete resucitarlos en el día final. 4. Cristo invita: Todo aquel que viene a Él encuentra vida y no será echado fuera. Acompáñanos a profundizar en la obra de Dios en nuestra salvación y en la suficiencia de Jesucristo, quien da vida eterna a los que el Padre le ha dado."
     },
     {
       "videoId": "yt_QH2JDdzk",
-      "title": "Los falsos discípulos no adoran, solo exigen | Juan 6: 28 - 34 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=yt_QH2JDdzk",
-      "thumbnail": "https://i2.ytimg.com/vi/yt_QH2JDdzk/hqdefault.jpg",
+      "title": "Los falsos discípulos no adoran, solo exigen",
+      "passage": "Juan 6:28-34",
+      "book": "Juan",
+      "preacher": "David González",
       "published": "2026-10-19T14:41:33+00:00",
-      "updated": "2026-12-20T15:41:11+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:05:08",
+      "description": ""
     },
     {
       "videoId": "-sgPwgX7z_g",
-      "title": "La recompensa de la generosidad | 2 Corintios 9: 6 - 15 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=-sgPwgX7z_g",
-      "thumbnail": "https://i2.ytimg.com/vi/-sgPwgX7z_g/hqdefault.jpg",
+      "title": "La recompensa de la generosidad",
+      "passage": "2 Corintios 9:6-15",
+      "book": "2 Corintios",
+      "preacher": "David González",
       "published": "2026-10-16T22:00:31+00:00",
-      "updated": "2026-12-20T14:54:58+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:01:34",
+      "description": ""
     },
     {
       "videoId": "Q8RdjjoOKP0",
-      "title": "¡Discipulos! Falsos y verdaderos – Segunda parte | Juan 6 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=Q8RdjjoOKP0",
-      "thumbnail": "https://i2.ytimg.com/vi/Q8RdjjoOKP0/hqdefault.jpg",
+      "title": "¡Discípulos! Falsos y verdaderos, segunda parte",
+      "passage": "Juan 6",
+      "book": "Juan",
+      "preacher": "David González",
       "published": "2026-10-09T03:54:03+00:00",
-      "updated": "2026-12-20T15:19:40+00:00",
-      "description": "",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:18:30",
+      "description": ""
     },
     {
       "videoId": "iU0nbgiCILs",
-      "title": "Arrebatados para estar siempre con el Señor | 1 Tesalinicenses 4: 13 - 18 | Johan Alvarino",
-      "url": "https://www.youtube.com/watch?v=iU0nbgiCILs",
-      "thumbnail": "https://i2.ytimg.com/vi/iU0nbgiCILs/hqdefault.jpg",
+      "title": "Arrebatados para estar siempre con el Señor",
+      "passage": "1 Tesalonicenses 4:13-18",
+      "book": "1 Tesalonicenses",
+      "preacher": "Johan Alvarino",
       "published": "2026-09-28T14:04:07+00:00",
-      "updated": "2026-12-20T14:52:10+00:00",
-      "description": "En 1 Tesalonicenses 4:13–18, Pablo presenta la esperanza de la Iglesia ante la venida de Cristo. Los creyentes que han muerto resucitarán, los que estén vivos serán arrebatados y todos serán reunidos con el Señor para estar siempre con Él. Esta verdad no fue dada para alimentar la especulación, sino para consolar, fortalecer la esperanza y motivar a la Iglesia a vivir fielmente mientras espera a Cristo.",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:04:57",
+      "description": "En 1 Tesalonicenses 4:13–18, Pablo presenta la esperanza de la Iglesia ante la venida de Cristo. Los creyentes que han muerto resucitarán, los que estén vivos serán arrebatados y todos serán reunidos con el Señor para estar siempre con Él. Esta verdad no fue dada para alimentar la especulación, sino para consolar, fortalecer la esperanza y motivar a la Iglesia a vivir fielmente mientras espera a Cristo."
     },
     {
       "videoId": "VcN_sHHeXb8",
-      "title": "!Discipulos¡ Falsos y Verdaderos | Juan 6:66 | David Gonzalez",
-      "url": "https://www.youtube.com/watch?v=VcN_sHHeXb8",
-      "thumbnail": "https://i3.ytimg.com/vi/VcN_sHHeXb8/hqdefault.jpg",
+      "title": "¡Discípulos! Falsos y verdaderos",
+      "passage": "Juan 6:66",
+      "book": "Juan",
+      "preacher": "David González",
       "published": "2026-09-25T05:10:56+00:00",
-      "updated": "2026-12-20T15:24:14+00:00",
-      "description": "Se dice que no todo lo que brilla es oro, y así como la Pirita, un material que engañó bobos en el pasado, hoy en día muchos viven creyendo una salvación que no es real en sus vidas. En este sermón compartiremos las características de los falsos y verdaderos discípulos.",
-      "channelTitle": "Sendas de Gracia - Iglesia Bíblica"
+      "duration": "1:19:03",
+      "description": "Se dice que no todo lo que brilla es oro, y así como la Pirita, un material que engañó bobos en el pasado, hoy en día muchos viven creyendo una salvación que no es real en sus vidas. En este sermón compartiremos las características de los falsos y verdaderos discípulos."
+    },
+    {
+      "videoId": "9cohmFRimlY",
+      "title": "Servidores de un Nuevo Pacto",
+      "passage": "2 Corintios 3:1-6",
+      "book": "2 Corintios",
+      "preacher": "David González",
+      "published": "2026-09-21T21:02:07+00:00",
+      "duration": "1:07:30",
+      "description": ""
+    },
+    {
+      "videoId": "Fzq_syVeXg8",
+      "title": "Cuando la gloria de Cristo está en juego",
+      "passage": "",
+      "book": "",
+      "preacher": "Johan Alvarino",
+      "published": "2026-09-08T20:02:12+00:00",
+      "duration": "1:11:09",
+      "description": "Dios no ha dejado su historia inconclusa. En Cristo convergen sus promesas, y en Apocalipsis vemos cómo su plan avanza hacia una consumación segura y gloriosa. Este sermón nos invita a leer toda la Escritura con Cristo como centro y meta, confiando en que el Dios que comenzó la historia cumplirá cada una de sus promesas. Aunque todavía no vemos todas las cosas sujetas bajo sus pies, vemos a Jesús. Por eso podemos esperar, obedecer y perseverar con confianza: el Cordero ya venció, está en el trono y llevará todas las cosas a su cumplimiento final."
+    },
+    {
+      "videoId": "KO7f7yL5GjU",
+      "title": "Cuando Cristo es el que alimenta, parte 2",
+      "passage": "Juan 6:10-15",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "2026-08-26T14:37:32+00:00",
+      "duration": "1:12:18",
+      "description": ""
+    },
+    {
+      "videoId": "L59Fnj8nfCQ",
+      "title": "Cuando Cristo es el que alimenta",
+      "passage": "Juan 6:1-9",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:18:19",
+      "description": ""
+    },
+    {
+      "videoId": "o88UtVAd04M",
+      "title": "El testigo final",
+      "passage": "Juan 5:39-47",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:06:00",
+      "description": ""
+    },
+    {
+      "videoId": "rE8cWorwmns",
+      "title": "Dos caminos, Dos destinos",
+      "passage": "Salmo 1",
+      "book": "Salmos",
+      "preacher": "Marco Pardo",
+      "published": "",
+      "duration": "57:24",
+      "description": ""
+    },
+    {
+      "videoId": "qO-wO4rtyQQ",
+      "title": "Cuando el nombre de Dios está en juego",
+      "passage": "",
+      "book": "",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:08:23",
+      "description": ""
+    },
+    {
+      "videoId": "BnqLripWAh0",
+      "title": "Testigos de la deidad de Cristo, parte 2",
+      "passage": "Juan 5:37-40",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:08:13",
+      "description": ""
+    },
+    {
+      "videoId": "GiDqSa7y4vA",
+      "title": "Testigos de la deidad de Cristo, parte 1",
+      "passage": "Juan 5:30-36",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:12:03",
+      "description": ""
+    },
+    {
+      "videoId": "RYh8JsmA1dU",
+      "title": "Faraón en mí",
+      "passage": "",
+      "book": "",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:00:20",
+      "description": ""
+    },
+    {
+      "videoId": "RJblAGtEfuo",
+      "title": "La providencia que endulza la aflicción",
+      "passage": "Romanos 8:28",
+      "book": "Romanos",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:04:55",
+      "description": ""
+    },
+    {
+      "videoId": "Qh2_k7YrkT0",
+      "title": "Solo Jesucristo es digno",
+      "passage": "Apocalipsis 5",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:05:05",
+      "description": ""
+    },
+    {
+      "videoId": "GagAhgs-9Q0",
+      "title": "La adoración al Soberano",
+      "passage": "Apocalipsis 4:7-11",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:12:00",
+      "description": ""
+    },
+    {
+      "videoId": "Bl6pQPFHFcI",
+      "title": "La majestad del Soberano",
+      "passage": "Apocalipsis 4:1-6",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:10:28",
+      "description": ""
+    },
+    {
+      "videoId": "wSkvFig4Jiw",
+      "title": "Oíd la voz del Espíritu",
+      "passage": "Textos seleccionados",
+      "book": "",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:07:20",
+      "description": ""
+    },
+    {
+      "videoId": "Z2CnzHp6UNE",
+      "title": "Todos escucharán la voz de Cristo",
+      "passage": "Juan 5:25-29",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:12:47",
+      "description": ""
+    },
+    {
+      "videoId": "4UGuDct8FBM",
+      "title": "La declaración más grande hecha por Jesús",
+      "passage": "Juan 5:17-24",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "2026-05-15T04:43:40+00:00",
+      "duration": "1:09:56",
+      "description": ""
+    },
+    {
+      "videoId": "DXTt80hzWY0",
+      "title": "El llamado de Cristo a salir del autoengaño y volver a la comunión con él",
+      "passage": "Apocalipsis 3:14-22",
+      "book": "Apocalipsis",
+      "preacher": "",
+      "published": "2026-05-10T02:32:23+00:00",
+      "duration": "1:04:44",
+      "description": "En Apocalipsis 3:14–22, Cristo confronta a la iglesia de Laodicea por su autoengaño espiritual. Aunque pensaban que eran ricos y no necesitaban nada, en realidad eran pobres, ciegos y desnudos delante de Dios. En este sermón veremos cómo el Señor: Revela nuestra verdadera condición. Demanda arrepentimiento y una devoción genuina. Promete comunión y recompensa a los que obedecen su llamado. Un mensaje que nos recuerda que la verdadera riqueza no se encuentra en lo que poseemos, sino en una relación viva y restaurada con Jesucristo."
+    },
+    {
+      "videoId": "TbJQtmrVA9w",
+      "title": "Agradándonos unos a otros por amor a Cristo",
+      "passage": "Romanos 15:1-6",
+      "book": "Romanos",
+      "preacher": "David González",
+      "published": "2026-05-06T22:44:16+00:00",
+      "description": "Romanos 15:1–6 nos llama a vivir una fe que no gira alrededor de nosotros mismos, sino del bien espiritual de los demás. Pablo exhorta a los creyentes fuertes a soportar las debilidades de los débiles, siguiendo el ejemplo de Cristo, quien no buscó agradarse a sí mismo. Este pasaje muestra que la paciencia, el consuelo de las Escrituras y la unidad entre hermanos tienen un propósito supremo: que la iglesia glorifique a Dios con un mismo sentir y una sola voz."
+    },
+    {
+      "videoId": "dxkeVIiJo_c",
+      "title": "El poder de la religión falsa",
+      "passage": "Juan 5:1-16",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "2026-05-04T04:28:02+00:00",
+      "description": ""
+    },
+    {
+      "videoId": "Xymr6P3vhBg",
+      "title": "Las siete palabras: Padre, en tus manos encomiendo mi espíritu",
+      "passage": "",
+      "book": "",
+      "preacher": "David González",
+      "published": "2026-05-01T19:30:16+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este série está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "CwnQ8GW1qhQ",
+      "title": "Las siete palabras: Consumado es",
+      "passage": "",
+      "book": "",
+      "preacher": "Johan Alvarino",
+      "published": "2026-05-01T19:30:12+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este série está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "YXG1ZyKTWDg",
+      "title": "Las siete palabras: Tengo sed",
+      "passage": "",
+      "book": "",
+      "preacher": "Juan David Arango",
+      "published": "2026-05-01T19:30:08+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este série está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "isY_gFiYMQA",
+      "title": "Las siete palabras: ¿Por qué me has abandonado?",
+      "passage": "",
+      "book": "",
+      "preacher": "Marco Pardo",
+      "published": "2026-05-01T19:30:03+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este série está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "ujLXsguIP5c",
+      "title": "Las siete palabras: ¡Mujer, he ahí tu hijo! He ahí tu madre",
+      "passage": "",
+      "book": "",
+      "preacher": "Marco Pardo",
+      "published": "2026-05-01T19:29:59+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este sermón está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "yeWfKMzzK5w",
+      "title": "Las siete palabras: Hoy estarás conmigo en el paraíso",
+      "passage": "",
+      "book": "",
+      "preacher": "Johan Alvarino",
+      "published": "2026-05-01T19:29:54+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este sermón está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "iOMP0t6hj1M",
+      "title": "Las siete palabras: Perdónalos porque no saben lo que hacen",
+      "passage": "",
+      "book": "",
+      "preacher": "David González",
+      "published": "2026-05-01T19:29:49+00:00",
+      "description": "En la cruz, Jesús no solo sufrió: habló. Estas “siete palabras” revelan la profundidad de su obra redentora y el corazón del evangelio. Este sermón está compuesto por 7 reflexiones breves, donde se expone cada declaración de Cristo desde la cruz, mostrando su significado bíblico y su relevancia para hoy. No son frases aisladas, sino una proclamación completa de la obra consumada de Jesús. Escucha cada palabra, medita en su verdad y contempla la cruz con mayor claridad."
+    },
+    {
+      "videoId": "paGi8BCawJs",
+      "title": "¿Tienes fe salvífica o fe muerta?",
+      "passage": "Juan 4:43-54",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "2026-04-17T04:14:09+00:00",
+      "description": "En este sermón basado en Evangelio de Juan 4:43–54, se confronta una idea común pero peligrosa: pensar que conocer acerca de Jesús es lo mismo que creer en Él. A través de este pasaje, veremos cómo Jesús expone una fe superficial que depende de señales visibles, y cómo afirma una fe verdadera que descansa únicamente en su palabra. Mientras algunos buscaban evidencias, un hombre aprendió a confiar en lo que Cristo dijo, incluso antes de ver el resultado. Este mensaje nos lleva a examinarnos con honestidad: ¿Es nuestra fe dependiente de circunstancias… o está firme en la palabra de Cristo? Una enseñanza clara sobre la diferencia entre una fe muerta y una fe salvadora. #evangelio #salvacion #jesus #biblia #fecristiana #arrepentimiento #vidaeterna #sanadoctrina https://comunidaddegraciai.org/ https://www.instagram.com/degraciacomunidad https://www.facebook.com/ICComunidaddegracia https://www.tiktok.com/@comunidaddegracia"
+    },
+    {
+      "videoId": "_7FdYlfBGNc",
+      "title": "El Perdón Bíblico",
+      "passage": "",
+      "book": "",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:14:50",
+      "description": ""
+    },
+    {
+      "videoId": "ORy5uRVa_jw",
+      "title": "El comienzo de los milagros en la manifestación de la gloria",
+      "passage": "Juan 2:1-11",
+      "book": "Juan",
+      "preacher": "",
+      "published": "",
+      "duration": "1:19:53",
+      "description": ""
+    },
+    {
+      "videoId": "ZbC0HUCSVTI",
+      "title": "El obrar de Cristo para la edificación de sus santos",
+      "passage": "Efesios 4:7-16",
+      "book": "Efesios",
+      "preacher": "Ivan Bojacá",
+      "published": "",
+      "duration": "1:07:16",
+      "description": ""
+    },
+    {
+      "videoId": "RsNF07HkICc",
+      "title": "El llamado de Cristo a permanecer fieles",
+      "passage": "Apocalipsis 2:8-11",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:12:09",
+      "description": ""
+    },
+    {
+      "videoId": "Wspk4XDGlXE",
+      "title": "¿Eres discípulo o simpatizante?",
+      "passage": "Juan 1:35-52",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:13:55",
+      "description": ""
+    },
+    {
+      "videoId": "CqCsSzf5he4",
+      "title": "¿Conoces al que bautiza en el Espíritu?",
+      "passage": "Juan 1:30-34",
+      "book": "Juan",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:14:11",
+      "description": ""
+    },
+    {
+      "videoId": "-KAlDc9LINw",
+      "title": "El llamado de Cristo a un amor inalterable",
+      "passage": "Apocalipsis 2:1-7",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:06:32",
+      "description": ""
+    },
+    {
+      "videoId": "Xvg5lN3UFDc",
+      "title": "Cristo glorioso en medio de Su iglesia",
+      "passage": "Apocalipsis 1:9-20",
+      "book": "Apocalipsis",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:10:47",
+      "description": ""
+    },
+    {
+      "videoId": "OceZg9SdBWo",
+      "title": "La oración que agrada al Señor",
+      "passage": "Efesios 6:18-20",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:16:21",
+      "description": ""
+    },
+    {
+      "videoId": "QuRzodOWl2g",
+      "title": "Tienes que confesar y abandonar tu pecado",
+      "passage": "Salmo 32",
+      "book": "Salmos",
+      "preacher": "David González",
+      "published": "",
+      "duration": "54:42",
+      "description": ""
+    },
+    {
+      "videoId": "SwrRBM4zwQM",
+      "title": "El principio de la sumisión mutua producida por el Espíritu",
+      "passage": "Efesios 6:5-9",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:09:30",
+      "description": ""
+    },
+    {
+      "videoId": "Kcen5D0Qgjk",
+      "title": "El Dios de maravillas",
+      "passage": "Daniel 6",
+      "book": "Daniel",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:18:08",
+      "description": ""
+    },
+    {
+      "videoId": "UIjww4NQswY",
+      "title": "El fruto de la renovación, parte 2",
+      "passage": "Efesios 5:22-33",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:08:04",
+      "description": ""
+    },
+    {
+      "videoId": "aLD1q_vv2p0",
+      "title": "Llenos del Espíritu",
+      "passage": "Efesios 5:18-21",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:06:11",
+      "description": ""
+    },
+    {
+      "videoId": "CBuufRytm4Y",
+      "title": "La promesa se cumplió: la redención llegó",
+      "passage": "",
+      "book": "",
+      "preacher": "",
+      "published": "",
+      "duration": "1:01:30",
+      "description": ""
+    },
+    {
+      "videoId": "tS7FxhXJw28",
+      "title": "El testimonio de un orgulloso",
+      "passage": "Daniel 4:37",
+      "book": "Daniel",
+      "preacher": "",
+      "published": "",
+      "duration": "1:04:21",
+      "description": ""
+    },
+    {
+      "videoId": "rGLDlNdjVas",
+      "title": "Vivir en el Espíritu, parte 2",
+      "passage": "Efesios 5:18-21",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "55:10",
+      "description": ""
+    },
+    {
+      "videoId": "J-ksl79d6XA",
+      "title": "Andar en la sabiduría de lo alto",
+      "passage": "Efesios 5:15-17",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:04:53",
+      "description": ""
+    },
+    {
+      "videoId": "D-r8B8cSiKY",
+      "title": "La preciosa justicia de Dios",
+      "passage": "Romanos 9:30-10:4",
+      "book": "Romanos",
+      "preacher": "José Soria",
+      "published": "",
+      "duration": "59:00",
+      "description": ""
+    },
+    {
+      "videoId": "bl3XIy935xE",
+      "title": "Todo bajo control",
+      "passage": "Daniel 1",
+      "book": "Daniel",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:09:21",
+      "description": ""
+    },
+    {
+      "videoId": "Ci-dxrI0zPM",
+      "title": "El llamado es a vivir en santidad",
+      "passage": "Efesios 4:17-32",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:06:22",
+      "description": ""
+    },
+    {
+      "videoId": "ha8zplIdji8",
+      "title": "El secreto de la vida feliz",
+      "passage": "Salmo 34",
+      "book": "Salmos",
+      "preacher": "Mauricio Lopera",
+      "published": "",
+      "duration": "48:17",
+      "description": ""
+    },
+    {
+      "videoId": "1f-46gA73S4",
+      "title": "Considerad vuestro camino",
+      "passage": "Hageo 1",
+      "book": "Hageo",
+      "preacher": "Johan Alvarino",
+      "published": "",
+      "duration": "1:11:51",
+      "description": ""
+    },
+    {
+      "videoId": "RmqXG7-PUhg",
+      "title": "El fruto de justicia en Cristo, parte 2",
+      "passage": "Efesios 4:30-32",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:10:50",
+      "description": ""
+    },
+    {
+      "videoId": "PFSsNS0ic_U",
+      "title": "El fruto de justicia en Cristo",
+      "passage": "Efesios 4:25-28",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "58:08",
+      "description": ""
+    },
+    {
+      "videoId": "Py2z1-sQCzg",
+      "title": "El creyente debe vivir como Cristo vivió",
+      "passage": "Efesios 4:20-24",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:02:27",
+      "description": ""
+    },
+    {
+      "videoId": "hFvZDR6SsFc",
+      "title": "El andar del creyente en el mundo, parte 2",
+      "passage": "Efesios 4:17-24",
+      "book": "Efesios",
+      "preacher": "David González",
+      "published": "",
+      "duration": "1:01:43",
+      "description": ""
+    },
+    {
+      "videoId": "poTcFO2tUj8",
+      "title": "La preciosa comunión con Cristo",
+      "passage": "Salmo 84",
+      "book": "Salmos",
+      "preacher": "Ricardo Morales",
+      "published": "",
+      "duration": "54:33",
+      "description": ""
     }
   ]
 }
