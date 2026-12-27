@@ -344,19 +344,19 @@
 
 .domingo-miercoles {
   position: relative;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   align-items: end;
-  justify-content: space-between;
-  gap: 14px 40px;
-  padding: 44px var(--margen);
+  gap: 18px var(--margen);
+  padding: 52px var(--margen);
   background: var(--forest);
   color: var(--ivory);
 }
 
 .domingo-miercoles strong {
   display: block;
-  font: 500 clamp(26px, 2.6vw, 40px) / 1.1 var(--serif);
+  margin-bottom: 12px;
+  font: 500 clamp(28px, 2.8vw, 44px) / 1.1 var(--serif);
 }
 
 /* ---------- Entrada ---------- */
@@ -525,6 +525,10 @@
 
   .domingo-escena img {
     object-position: 50% 22%;
+  }
+
+  .domingo-miercoles {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .domingo-paradas time {

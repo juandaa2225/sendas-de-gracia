@@ -31,7 +31,7 @@ Los caminos del emblema que suben hacia la cruz son el motivo del sitio.
 
 - Una línea dorada fina acompaña el recorrido y marca el punto donde va el lector.
 - Las fotos de cabecera se recortan con la curva de una hoja del emblema.
-- El emblema aparece grande y sobrio en la portada, el menú móvil y los cierres de página.
+- El emblema aparece grande y sobrio en la portada, el menú móvil y los cierres de página. Siempre completo: las hojas nunca van sin la cruz ni se recortan contra el borde.
 - Cada página tiene un solo momento protagonista: portada y "Tu domingo" en el inicio, distintivos apilados en Nosotros, índice que acompaña la lectura en la declaración doctrinal y elección de hora en Visítanos.
 
 Variantes aprobadas del verde bosque para profundidad: `#10251B`. Para texto dorado sobre fondos claros se usa el dorado tinta `#76592A`, porque `#C2A46B` no tiene contraste suficiente.

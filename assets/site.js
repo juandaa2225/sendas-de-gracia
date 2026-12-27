@@ -211,7 +211,7 @@ const iniciarBuscador = (form, lista, mensajes) => {
   const distintos = (campo) => [...new Set(mensajes.map((m) => m[campo]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es", { numeric: true }));
   llenar(form.elements.libro, distintos("book"));
   llenar(form.elements.predicador, distintos("preacher"));
-  const tanda = window.innerWidth <= 820 ? 6 : 12;
+  const tanda = window.innerWidth < 600 ? 6 : 12;
   let visibles = tanda;
 
   const pintar = () => {
