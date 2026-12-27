@@ -92,6 +92,12 @@ const iluminados = [...document.querySelectorAll(".iluminado")].map((titulo) => 
   return { titulo, spans: [...titulo.querySelectorAll("span")] };
 });
 const tira = document.querySelector(".tira");
+// Distintivos: el alto de cada capa define dónde se detiene (ver .capas en styles.css).
+const altoDeCapas = new ResizeObserver((capas) => {
+  capas.forEach(({ target }) => target.style.setProperty("--alto", `${target.offsetHeight}px`));
+});
+document.querySelectorAll(".capas li").forEach((capa) => altoDeCapas.observe(capa));
+
 const indice = document.querySelector(".doctrina-indice");
 const articulos = [...document.querySelectorAll(".doctrina article")];
 const acotar = (n) => Math.min(1, Math.max(0, n));

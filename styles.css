@@ -924,11 +924,11 @@ h2 {
   font: 400 15px var(--sans);
 }
 
-@media (min-height: 700px) {
-  .capas li {
-    position: sticky;
-    top: calc(var(--cabeza) + (var(--i) * 10px));
-  }
+/* Cada capa se detiene bajo el menú. Si es más alta que la pantalla, se detiene cuando ya se vio su final:
+   así la siguiente nunca tapa texto sin leer. site.js mide el alto; sin JavaScript no se apilan. */
+.capas li[style*="--alto"] {
+  position: sticky;
+  top: min(calc(var(--cabeza) + (var(--i) * 10px)), calc(100svh - var(--alto)));
 }
 
 /* ---------- Declaración doctrinal ---------- */
