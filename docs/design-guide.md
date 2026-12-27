@@ -25,11 +25,21 @@ Regla práctica:
 - 10% dorado.
 - El dorado nunca debe dominar.
 
+## Concepto visual: la senda
+
+Los caminos del emblema que suben hacia la cruz son el motivo del sitio.
+
+- Una línea dorada fina acompaña el recorrido y marca el punto donde va el lector.
+- Las fotos de cabecera se recortan con la curva de una hoja del emblema.
+- El emblema aparece grande y sobrio en la portada, el menú móvil y los cierres de página.
+- Cada página tiene un solo momento protagonista: portada y "Tu domingo" en el inicio, distintivos apilados en Nosotros, índice que acompaña la lectura en la declaración doctrinal y elección de hora en Visítanos.
+
+Variantes aprobadas del verde bosque para profundidad: `#10251B`. Para texto dorado sobre fondos claros se usa el dorado tinta `#74551F`, porque `#C2A46B` no tiene contraste suficiente.
+
 ## Menú recomendado
 
-Navegación principal:
+Navegación principal (el logo lleva al inicio):
 
-- Inicio
 - Nosotros
 - Predicaciones
 - Ministerios
@@ -61,21 +71,21 @@ Subtítulo:
 
 ## Estructura home
 
-1. Hero: misión clara y CTA de visita.
-2. Bienvenida: quiénes somos en tono pastoral.
-3. Reuniones: domingo, estudio bíblico y ubicación.
-4. Pilares: Cristo, Escritura, gracia y misión.
-5. Predicaciones: mensajes recientes y archivo.
-6. Ministerios: niños, jóvenes, familias, grupos y misiones.
-7. Planifica tu visita: qué esperar, niños, parqueadero y contacto.
+1. Portada: misión clara, CTA de visita y próximo culto.
+2. Tu domingo: la mañana hora por hora y el culto de oración.
+3. Quiénes somos y fotos de la vida congregacional.
+4. Convicciones: los seis distintivos.
+5. Predicaciones: mensaje más reciente y tres anteriores.
+6. Ministerios.
+7. Invitación final con dirección y mapa.
 8. Footer: horarios, redes, contacto y enlaces.
 
 ## Directrices UI
 
 - Usar mucho espacio en blanco; evitar saturación visual.
-- Botón primario: dorado con texto marfil.
-- Botón secundario: borde verde y fondo transparente.
-- Tarjetas: marfil o beige, borde fino y sombra mínima.
+- Botón primario: dorado con texto verde oscuro (el marfil sobre dorado no se lee bien).
+- Botón secundario: borde fino del color del texto y fondo transparente.
+- Preferir composiciones abiertas, líneas y fotos grandes antes que tarjetas.
 - Iconografía: lineal, simple, en verde o dorado.
 - Divisores: líneas doradas finas, sin decoración pesada.
 - Tipografías: títulos serif y texto sans legible.
@@ -83,19 +93,11 @@ Subtítulo:
 
 ## Tipografía
 
-Títulos:
+Títulos: Cormorant Garamond.
 
-- Cormorant Garamond.
-- Cinzel.
-- Playfair Display.
+Uso: `H1`, `H2`, citas bíblicas y frases institucionales. Cinzel se reserva para el nombre de la iglesia en el logo.
 
-Uso: `H1`, `H2`, citas bíblicas y frases institucionales.
-
-Texto:
-
-- Inter.
-- Source Sans 3.
-- Lato.
+Texto: Inter.
 
 Uso: párrafos, navegación, tarjetas y formularios.
 

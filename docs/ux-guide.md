@@ -75,6 +75,18 @@ Dirección práctica:
 - Pausar animaciones ambientales cuando estén fuera del viewport o la pestaña no esté visible.
 - En móvil, adaptar la interacción a scroll, toque y composición; no intentar reproducir literalmente una experiencia de cursor.
 
+Implementación actual:
+
+- `[data-revela]` marca lo que aparece suavemente al entrar en pantalla.
+- `.iluminado` enciende un titular palabra por palabra con el scroll; usarlo una vez por página.
+- Los estilos de entrada solo se aplican dentro de `prefers-reduced-motion: no-preference`.
+
+Metas de carga:
+
+- Portada visible en menos de 2,5 s con 4G lento.
+- Inicio por debajo de 1,5 MB en total.
+- Fotos nuevas en WebP, en dos tamaños, con `srcset`, `width` y `height`.
+
 Límites:
 
 - No usar scrolljacking.
