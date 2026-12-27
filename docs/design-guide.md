@@ -34,7 +34,7 @@ Los caminos del emblema que suben hacia la cruz son el motivo del sitio.
 - El emblema aparece grande y sobrio en la portada, el menú móvil y los cierres de página.
 - Cada página tiene un solo momento protagonista: portada y "Tu domingo" en el inicio, distintivos apilados en Nosotros, índice que acompaña la lectura en la declaración doctrinal y elección de hora en Visítanos.
 
-Variantes aprobadas del verde bosque para profundidad: `#10251B`. Para texto dorado sobre fondos claros se usa el dorado tinta `#74551F`, porque `#C2A46B` no tiene contraste suficiente.
+Variantes aprobadas del verde bosque para profundidad: `#10251B`. Para texto dorado sobre fondos claros se usa el dorado tinta `#76592A`, porque `#C2A46B` no tiene contraste suficiente.
 
 ## Menú recomendado
 
