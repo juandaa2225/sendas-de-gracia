@@ -4,7 +4,7 @@ Ideas pendientes para mejorar el sitio sin perder el tono reverente, claro y pas
 
 ## Alta prioridad
 
-- Reemplazar imágenes temporales por fotografías reales de la iglesia: congregación, predicación, bienvenida, Biblia/púlpito y espacios de reunión. Las más urgentes son el salón de la amistad (10:00 en "Tu domingo") y las del ministerio de niños y jóvenes.
+- Reemplazar imágenes temporales por fotografías reales de la iglesia: congregación, predicación, bienvenida, Biblia/púlpito y espacios de reunión. Las más urgentes son el salón de la amistad (10:00 en "Tu domingo") y las del ministerio de niños.
 - Completar los datos de cada ministerio (días, horarios, edades y persona de contacto) para que un visitante sepa cómo sumarse.
 - Agregar la imagen para compartir en redes (`og:image`) cuando esté definido el dominio final, porque necesita una dirección completa.
 
