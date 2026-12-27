@@ -111,6 +111,15 @@
   const [halo, punta] = senda.querySelectorAll("circle");
   const paradas = [...domingo.querySelectorAll(".domingo-paradas li")];
   const escenas = [...domingo.querySelectorAll(".domingo-escena figure")];
+  // Las fotos se piden antes de llegar: si no, la escena cambia y la imagen aparece tarde.
+  new IntersectionObserver(
+    (entradas, vigia) => {
+      if (!entradas.some((e) => e.isIntersecting)) return;
+      escenas.forEach((f) => (f.querySelector("img").loading = "eager"));
+      vigia.disconnect();
+    },
+    { rootMargin: "60% 0px" },
+  ).observe(domingo);
   let largo = 0;
   let puntos = [];
   let activa = -1;
