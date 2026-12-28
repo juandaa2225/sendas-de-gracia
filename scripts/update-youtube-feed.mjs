@@ -118,10 +118,14 @@ for (const video of [...feed, ...cached]) {
   known.add(video.videoId);
   added.push(video);
 }
-added.sort((a, b) => new Date(b.published) - new Date(a.published));
 
-// La base ya viene en orden y tiene mensajes antiguos sin fecha exacta: lo nuevo siempre va antes.
-const videos = [...added, ...base];
+// La base ya viene en orden y sus mensajes sin fecha exacta son los más antiguos:
+// cada mensaje nuevo entra antes del primero que sea más viejo o no tenga fecha.
+const videos = [...base];
+for (const video of added) {
+  const index = videos.findIndex(({ published }) => !published || new Date(published) < new Date(video.published));
+  videos.splice(index < 0 ? videos.length : index, 0, video);
+}
 const output = `${JSON.stringify({ channelId: CHANNEL_ID, generatedAt: new Date().toISOString(), videos }, null, 2)}\n`;
 await mkdir(new URL("./", CACHE), { recursive: true });
 await writeFile(CACHE, output);
