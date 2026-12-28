@@ -14,6 +14,7 @@ Ideas pendientes para mejorar el sitio sin perder el tono reverente, claro y pas
 
 ## Baja prioridad
 
+- Volver a publicar Misiones en Ministerios y en el home cuando la iglesia confirme que el ministerio está fortalecido. Texto anterior: "Participación en la extensión del evangelio en la ciudad y hasta donde Dios abra puertas."
 - Documentar convenciones nuevas de componentes si se repiten en varias páginas.
 
 ## Notas de criterio
