@@ -59,7 +59,15 @@ document.addEventListener("keydown", (evento) => {
   botonMenu.focus();
 });
 window.matchMedia("(min-width: 1081px)").addEventListener("change", () => alternarMenu(false));
-// Con el menú abierto, el foco no sale hacia la página que queda detrás.
+// Con el menú abierto, Tab da la vuelta dentro del encabezado y el foco no sale hacia la página que queda detrás.
+encabezado.addEventListener("keydown", (evento) => {
+  if (evento.key !== "Tab" || !encabezado.classList.contains("menu-open")) return;
+  const enfocables = [...encabezado.querySelectorAll("a, button")].filter((nodo) => nodo.checkVisibility({ visibilityProperty: true }));
+  const [borde, destino] = evento.shiftKey ? [enfocables[0], enfocables.at(-1)] : [enfocables.at(-1), enfocables[0]];
+  if (document.activeElement !== borde) return;
+  evento.preventDefault();
+  destino.focus();
+});
 encabezado.addEventListener("focusout", (evento) => {
   if (encabezado.classList.contains("menu-open") && evento.relatedTarget && !encabezado.contains(evento.relatedTarget)) botonMenu.focus();
 });
