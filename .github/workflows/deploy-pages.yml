@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: read
   pages: write
   id-token: write
@@ -29,8 +30,21 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Restore sermon archive
+        uses: actions/cache@v4
+        with:
+          path: .cache/sermons.json
+          key: sermons-${{ github.run_id }}
+          restore-keys: sermons-
       - name: Update YouTube sermon feed
         run: node scripts/update-youtube-feed.mjs
+      # GitHub apaga las tareas programadas tras 60 días sin cambios en el repo; esto reinicia el conteo.
+      - name: Keep daily schedule active
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy-pages.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

@@ -3,278 +3,186 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Sendas de Gracia es una iglesia bíblica reunida alrededor de Cristo, Su Palabra, la adoración y la misión." />
-    <title>Sendas de Gracia · Iglesia Bíblica</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="assets/logos/verde.png" type="image/png" />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20260611-whatsapp" />
+    <title>Sendas de Gracia · Iglesia Bíblica en Envigado</title>
+    <meta name="description" content="Sendas de Gracia es una iglesia bíblica en Envigado reunida alrededor de Cristo, Su Palabra, la adoración y la misión." />
+    <meta property="og:title" content="Sendas de Gracia · Iglesia Bíblica en Envigado" />
+    <meta property="og:description" content="Sendas de Gracia es una iglesia bíblica en Envigado reunida alrededor de Cristo, Su Palabra, la adoración y la misión." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta name="theme-color" content="#10251b" />
+    <link rel="icon" href="assets/icons/logo-verde.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=senda-6" />
+    <link rel="stylesheet" href="assets/senda.css?v=senda-6" />
   </head>
   <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Sendas de Gracia">
-        <img src="assets/logos/verde.png" alt="" class="brand-logo" width="54" height="54" />
-        <span class="brand-lockup">
-          <span class="brand-subtitle">Iglesia Bíblica</span>
-          <span class="brand-title"><span>Sendas</span><span class="brand-title-small">de</span><span>Gracia</span></span>
-        </span>
+      <a class="brand" href="./">
+        <img src="assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
       </a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">☰</button>
-      <nav class="site-nav" aria-label="Navegación principal">
-        <div class="nav-dropdown nav-dropdown-link">
-          <a class="nav-dropdown-toggle" href="nosotros/">Nosotros</a>
-          <div class="nav-dropdown-menu">
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <div class="nav-grupo">
+          <a href="nosotros/">Nosotros</a>
+          <div>
             <a href="nosotros/#distintivos">Distintivos</a>
             <a href="recursos/declaracion-doctrinal/">Declaración doctrinal</a>
           </div>
         </div>
         <a href="predicaciones/">Predicaciones</a>
         <a href="ministerios/">Ministerios</a>
-        <div class="nav-dropdown">
-          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Recursos</button>
-          <div class="nav-dropdown-menu">
-            <a href="recursos/blog/">Blog</a>
-          </div>
-        </div>
+        <a href="recursos/">Recursos</a>
         <a href="visitanos/">Visítanos</a>
       </nav>
-      <a class="header-cta" href="visitanos/">Planifica tu visita</a>
+      <a class="btn" href="visitanos/">Planifica tu visita</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
     </header>
 
-    <main>
-      <section class="hero hero-home hero-motion" data-hero-depth>
-        <div class="hero-copy">
-          <p class="kicker">Iglesia bíblica en misión</p>
-          <h1>Impartimos fielmente la verdad bíblica</h1>
-          <p class="hero-lede">Para que conozcan a Dios y le sirvan en adoración, ministerio y evangelismo.</p>
+    <main id="contenido">
+      <section class="portada sobre-verde">
+        <picture class="portada-foto">
+          <source media="(max-width: 820px)" srcset="assets/images/web/portada-movil-540.webp 540w, assets/images/web/portada-movil-900.webp 900w" sizes="100vw" />
+          <img src="assets/images/web/portada-960.webp" srcset="assets/images/web/portada-960.webp 960w, assets/images/web/portada-1672.webp 1672w" sizes="100vw" alt="Un pastor expone la Palabra de Dios desde el púlpito de Sendas de Gracia" width="1672" height="941" fetchpriority="high" />
+        </picture>
+        <div class="portada-velo"></div>
+        <div class="portada-luz"></div>
+        <svg class="portada-emblema" viewBox="0 0 179.03093 169.832" aria-hidden="true">
+          <defs>
+            <linearGradient id="hoja-luz" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="150">
+              <stop offset="0" stop-color="#f3dfae" stop-opacity="0.7" />
+              <stop offset="0.55" stop-color="#f7f3ea" stop-opacity="0.3" />
+              <stop offset="1" stop-color="#f7f3ea" stop-opacity="0.08" />
+            </linearGradient>
+          </defs>
+            <path class="hoja" style="--retraso: 0ms" pathLength="1" d="M95.9219 0.0984 c 0.052,-1.6414 -0.819,17.2772 -1.1131,53.4076 -0.3393,41.6675 -0.3687,46.8502 6.2028,60.7787 0.4201,-0.067 0.8364,-0.1365 1.2469,-0.2072 1.5427,-0.2657 2.6396,-0.4198 3.6592,-0.3902 1.0796,0.032 2.0762,0.3515 2.8836,0.94 1.3315,0.9702 2.1464,2.7386 1.7177,4.5439 -0.3269,1.3774 -1.2514,2.4511 -2.4159,3.0045 -0.7867,0.3737 -1.6247,0.5247 -2.4851,0.5369 4.0622,6.526 9.214,12.923 15.429,19.1477 6.245,6.2546 9.7825,9.0697 12.8339,10.2123 0.9222,0.3452 3.0151,0.5476 4.6503,0.4526 2.4118,-0.142 3.2774,-0.4824 4.5842,-1.803 1.9213,-1.9411 2.3957,-4.0485 1.4919,-6.6259 -0.9806,-2.7965 -2.6812,-4.4592 -13.3464,-13.0483 -17.8873,-14.4064 -24.4875,-22.4611 -28.0443,-34.2238 -0.6995,-2.3138 -4.3407,-17.9595 -6.5355,-79.6762 -0.3224,-9.0698 -0.7942,-15.9647 -0.7592,-17.0496 z" />
+            <path class="hoja" style="--retraso: 130ms" pathLength="1" d="M81.7455 0.2296 c -0.7557,21.108 -1.0025,37.6733 -1.5363,48.9309 -0.665,24.7585 -3.6126,44.7707 -8.2553,54.6333 -4.7829,10.1612 -11.7069,17.4037 -29.3408,30.6912 -6.7761,5.1061 -8.7933,7.7613 -8.7933,11.5755 0,2.9569 1.1296,4.6551 3.9129,5.8839 v 0 c 5.5136,2.4337 11.8126,-1.2865 22.4947,-13.2855 4.978,-5.5917 9.0323,-10.8427 12.2773,-15.9623 -0.3662,0.012 -0.6787,0 -1.0118,-0.037 -1.3944,-0.1453 -2.8989,-0.8048 -3.7243,-2.2965 -0.7425,-1.342 -0.76,-2.9873 0,-4.3362 0,0 0.01,-0.01 0.011,-0.014 0.6106,-1.0704 1.5899,-1.7279 2.5973,-2.0645 0.6926,-0.2311 1.4571,-0.3099 2.3171,-0.2563 0.8372,0.052 1.8165,0.202 3.2748,0.4501 0.4043,0.069 0.7941,0.1338 1.1725,0.1958 2.5695,-5.4181 4.2754,-10.8176 5.2591,-16.4589 1.4117,-8.0955 2.9401,-20.5671 0.909,-57.5102 -0.7179,-13.3846 -0.6543,-26.8563 -1.5648,-40.1397 z" />
+            <path class="hoja" style="--retraso: 260ms" pathLength="1" d="M67.0090 36.1768 l -0.801,9.5033 c -1.4515,17.2225 -3.8746,29.39 -7.2507,36.4096 -2.538,5.2767 -7.7637,11.7439 -12.159,15.0482 -7.0637,5.3105 -17.9218,10.9753 -36.8634,19.2319 -7.363,3.2096 -9.9342,5.8905 -9.9342,10.3586 0,2.1784 2.1705,5.109 4.0705,5.4952 v 0 c 2.5808,0.5236 5.8754,-0.381 10.7404,-2.9491 26.9192,-14.2093 43.1884,-28.326 48.4518,-42.0419 2.8523,-7.434 3.3393,-11.8256 3.5471,-32.0497 z" />
+            <path class="hoja" style="--retraso: 390ms" pathLength="1" d="M110.0978 36.7519 c -0.3992,0.2464 -0.1955,8.7757 0.599,25.1391 1.0119,20.8304 4.0897,29.385 14.4218,40.0792 3.1801,3.2914 8.0874,7.7204 10.9053,9.8418 6.9973,5.2675 19.2631,12.9361 27.559,17.2304 4.6955,2.4304 7.5167,3.5621 8.8811,3.5621 6.108,0 8.6145,-5.8475 4.6613,-10.8732 -1.7828,-2.2663 -4.3943,-3.7125 -16.2104,-8.9783 -24.0641,-10.7234 -34.1118,-17.7566 -40.2518,-28.175 -4.4777,-7.5976 -8.1958,-23.1095 -9.5493,-39.8374 -0.3649,-4.5136 -0.8236,-8.1093 -1.016,-7.9887 z" />
+          <path class="espada" d="M89.4941 94.1819 c -0.4089,-0.1003 -0.8471,-0.099 -1.2723,0.026 -3.178,1.2589 -2.2423,5.5587 -1.8951,8.1829 0.7258,5.6982 1.2507,11.5642 1.367,14.9559 -0.1034,-0.027 -0.1847,-0.039 -0.2945,-0.056 -0.2259,-0.035 -0.5346,-0.073 -0.9064,-0.1094 -4.0371,-0.3947 -6.6453,-0.7425 -10.7653,-1.4433 -1.4489,-0.2466 -2.3955,-0.387 -3.1251,-0.4322 -0.7296,-0.046 -1.2793,0.018 -1.7707,0.1827 -0.7385,0.2468 -1.3713,0.6976 -1.7497,1.3609 -0.457,0.8113 -0.4492,1.8656 0.011,2.6927 0.512,0.9252 1.4875,1.3964 2.5572,1.5079 0.9052,0.093 1.4926,0.035 4.3132,-0.4455 3.3833,-0.5769 6.6518,-1.0067 9.8716,-1.3007 0.4606,-0.042 0.8929,-0.087 1.2239,-0.1248 0.1655,-0.019 0.3042,-0.037 0.4144,-0.051 0.055,-0.011 0.1023,-0.015 0.1472,-0.023 0.015,0 0.059,-0.017 0.071,-0.018 0.011,2.1202 -0.1151,7.6976 -0.4038,16.0383 -0.1076,3.1096 -0.3432,8.4173 -0.4626,10.4613 -0.034,0.599 -0.1101,1.9093 -0.1662,2.9133 -0.1369,2.4162 -0.4652,7.2509 -0.6266,9.2319 -0.072,0.8877 -0.2052,2.5283 -0.2966,3.6461 -0.2726,3.3418 -0.2339,4.8201 0.2924,6.145 1.3198,3.3237 5.256,3.1484 6.0848,-1.1065 0.1914,-0.984 0.1859,-2.3846 0.046,-4.0915 -0.872,-10.6661 -1.0854,-14.3915 -1.5582,-27.4107 -0.074,-2.0436 -0.1918,-5.2791 -0.263,-7.1895 v 0 c -0.071,-1.9072 -0.1591,-4.416 -0.1955,-5.5681 -0.038,-1.1588 -0.082,-2.4366 -0.1012,-2.871 0,-0.026 0.012,-0.1667 0.011,-0.196 0,8e-4 0.011,0 0.013,0 0.3753,0.099 0.7479,0.1146 1.5625,0.1848 0.7385,0.064 1.7412,0.1629 2.1935,0.2161 4.0175,0.4712 5.836,0.7267 8.6623,1.2227 0.9046,0.1589 1.8581,0.3102 2.2796,0.3498 1.0476,0.098 1.9613,0 2.7255,-0.3587 0.7641,-0.3632 1.3583,-1.0637 1.5626,-1.9243 0.2572,-1.083 -0.2335,-2.1898 -1.1041,-2.8241 -0.5462,-0.3975 -1.2278,-0.6304 -2.061,-0.6549 -0.8338,-0.024 -1.8574,0.1083 -3.3732,0.3698 -3.9659,0.6833 -8.6941,1.3107 -11.9115,1.5813 -0.1819,0.015 -0.3041,0.031 -0.4542,0.063 0.044,-1.2519 0.07,-2.4147 0.2439,-4.5058 0.2493,-3.0038 0.602,-6.4773 0.9675,-9.3366 0.056,-0.4417 0.1785,-1.3899 0.2691,-2.1047 v 0 c 0.2101,-1.65 0.3037,-3.2053 0.1598,-4.1783 v 0 c -0.1463,-0.9952 -0.5529,-1.8495 -1.186,-2.4211 -0.3166,-0.2857 -0.6972,-0.4893 -1.1062,-0.5901 z" />
+        </svg>
+        <div class="portada-hilo"></div>
+        <canvas class="portada-chispas" aria-hidden="true"></canvas>
+        <div class="portada-texto">
+          <h1><span>Impartimos</span> <span style="--retraso: 90ms">fielmente la</span> <span style="--retraso: 180ms">verdad bíblica</span></h1>
+          <p class="portada-lema">Para que conozcan a Dios y le sirvan en adoración, ministerio y evangelismo.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="visitanos/">Planifica tu visita</a>
-            <a class="btn btn-light" href="predicaciones/">Ver predicaciones</a>
+            <a class="btn" href="visitanos/">Planifica tu visita</a>
+            <a class="btn btn-linea" href="predicaciones/">Ver predicaciones</a>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Próxima reunión">
-          <div>
-            <span>Próxima reunión</span>
-            <strong>Domingo · 10:30 a.m.</strong>
-          </div>
-          <p>Oración y escuela dominical desde las 8:30 a.m.</p>
+        <aside class="portada-reunion" aria-label="Próximo culto de adoración">
+          <p>Próximo culto de adoración</p>
+          <strong><span data-fecha>Domingo</span>, <span class="hora">10:30&nbsp;a.&nbsp;m.</span></strong>
+          <p data-faltan>Envigado, Antioquia</p>
         </aside>
       </section>
 
-      <section class="intro-band">
+      <section class="domingo" data-hora="0" aria-labelledby="domingo-titulo">
+        <svg class="domingo-senda" aria-hidden="true"><defs><radialGradient id="senda-luz"><stop offset="0" stop-color="#e8cf94" stop-opacity="0.34" /><stop offset="0.4" stop-color="#c2a46b" stop-opacity="0.12" /><stop offset="1" stop-color="#c2a46b" stop-opacity="0" /></radialGradient></defs><path class="senda-huella" /><path /><circle class="senda-halo" r="300" fill="url(#senda-luz)" /><circle r="6" /></svg>
+        <div class="domingo-lampara">
+          <blockquote>
+            <p>Lámpara es a mis pies tu palabra, y lumbrera a mi camino.</p>
+            <cite>Salmo 119:105</cite>
+          </blockquote>
+        </div>
+        <h2 id="domingo-titulo" class="solo-lector">Tu domingo con nosotros</h2>
+        <div class="domingo-camino">
+          <div class="domingo-escena">
+            <figure><img src="assets/images/web/domingo-oracion-640.webp" srcset="assets/images/web/domingo-oracion-640.webp 640w, assets/images/web/domingo-oracion-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 55vw" alt="Un líder de la iglesia dirige la oración congregacional" width="1000" height="1778" loading="lazy" /></figure>
+            <figure><img src="assets/images/web/domingo-escuela-900.webp" srcset="assets/images/web/domingo-escuela-900.webp 900w, assets/images/web/domingo-escuela-1500.webp 1500w" sizes="(max-width: 820px) 100vw, 110vw" alt="Miembros de la iglesia participan en una clase bíblica" width="1500" height="844" loading="lazy" /></figure>
+            <figure><img src="assets/images/web/domingo-amistad-640.webp" srcset="assets/images/web/domingo-amistad-640.webp 640w, assets/images/web/domingo-amistad-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 55vw" alt="Dos hermanas comparten la reunión con sus Biblias abiertas" width="1000" height="1778" loading="lazy" /></figure>
+            <figure><img src="assets/images/web/domingo-culto-640.webp" srcset="assets/images/web/domingo-culto-640.webp 640w, assets/images/web/domingo-culto-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 60vw" alt="Un hermano guía el canto congregacional" width="1000" height="1252" loading="lazy" /></figure>
+          </div>
+          <ol class="domingo-paradas">
+            <li><div><time datetime="08:30">8:30</time><h3>Empezamos orando</h3><p>Media hora de oración como iglesia, antes de todo lo demás.</p></div></li>
+            <li><div><time datetime="09:00">9:00</time><h3>Escuela dominical</h3><p>Una hora de estudio bíblico, con clases para adultos y para niños.</p></div></li>
+            <li><div><time datetime="10:00">10:00</time><h3>Salón de la amistad</h3><p>Un espacio para saludarnos y conversar. Si es tu primera vez, es un buen momento para llegar.</p></div></li>
+            <li><div><time datetime="10:30">10:30</time><h3>Culto de adoración</h3><p>Cantos congregacionales, oración y predicación expositiva, hasta las 12:30&nbsp;p.&nbsp;m.</p><div class="actions"><a class="btn" href="visitanos/">Planifica tu visita</a></div></div></li>
+          </ol>
+        </div>
+        <div class="domingo-miercoles"><p><strong>Dependemos de Dios en cada paso.</strong> La oración congregacional acompaña nuestra adoración, enseñanza y vida como iglesia.</p><p>Culto de oración: último miércoles de cada mes, 6:30&nbsp;p.&nbsp;m. a 8:00&nbsp;p.&nbsp;m.</p></div>
+      </section>
+
+      <section class="bloque familia">
+        <h2 class="iluminado">Una familia reunida alrededor de Cristo y Su Palabra.</h2>
+        <div class="familia-texto" data-revela>
+          <p class="entrada">Nuestra misión es impartir continuamente la verdad bíblica al pueblo de Dios para que lo conozcan y lo sirvan en adoración, ministerio y evangelismo.</p>
+          <div class="actions"><a class="btn btn-linea" href="nosotros/">Conoce quiénes somos</a></div>
+        </div>
+      </section>
+
+      <section class="tira" aria-label="Vida congregacional">
+        <ul>
+          <li><figure class="aura"><img src="assets/images/web/piano-640.webp" srcset="assets/images/web/piano-640.webp 640w, assets/images/web/piano-1000.webp 1000w" sizes="(max-width: 820px) 74vw, 45vw" alt="Un hermano acompaña los cantos al piano" width="1000" height="1693" loading="lazy" /></figure><p>Adoración reverente</p></li>
+          <li><figure class="aura ancha"><img src="assets/images/web/clase-800.webp" srcset="assets/images/web/clase-800.webp 800w, assets/images/web/clase-1600.webp 1600w" sizes="(max-width: 820px) 74vw, 45vw" alt="Un maestro enseña una clase bíblica" width="1600" height="900" loading="lazy" /></figure><p>Formados en la Palabra</p></li>
+          <li><figure class="aura"><img src="assets/images/web/biblia-640.webp" srcset="assets/images/web/biblia-640.webp 640w, assets/images/web/biblia-1000.webp 1000w" sizes="(max-width: 820px) 74vw, 45vw" alt="Una persona sostiene su Biblia abierta durante la reunión" width="1000" height="1778" loading="lazy" /></figure><p>La Palabra al centro</p></li>
+          <li><figure class="aura ancha"><img src="assets/images/web/familia-800.webp" srcset="assets/images/web/familia-800.webp 800w, assets/images/web/familia-1600.webp 1600w" sizes="(max-width: 820px) 74vw, 45vw" alt="Una madre sostiene a su hijo durante la reunión" width="1600" height="900" loading="lazy" /></figure><p>Una familia de fe</p></li>
+          <li><figure class="aura"><img src="assets/images/web/servicio-640.webp" srcset="assets/images/web/servicio-640.webp 640w, assets/images/web/servicio-1000.webp 1000w" sizes="(max-width: 820px) 74vw, 45vw" alt="Una hermana sirve durante una actividad de la iglesia" width="1000" height="1778" loading="lazy" /></figure><p>Cada uno sirve</p></li>
+        </ul>
+      </section>
+
+      <section class="bloque sobre-verde convicciones" id="distintivos">
         <div>
-          <p class="kicker">Bienvenido</p>
-          <h2>Una familia reunida alrededor de Cristo y Su Palabra.</h2>
+          <h2 data-revela>Convicciones que cuidamos</h2>
+          <p class="entrada" data-revela>Seis distintivos orientan cómo adoramos, cuidamos a las familias y caminamos juntos.</p>
+          <div class="actions" data-revela><a class="btn" href="nosotros/#distintivos">Leer los distintivos</a><a class="btn btn-linea" href="recursos/declaracion-doctrinal/">Lo que creemos</a></div>
         </div>
-        <p>Nuestra misión es impartir continuamente la verdad bíblica al pueblo de Dios para que lo conozcan y lo sirvan en adoración, ministerio y evangelismo.</p>
-      </section>
-
-      <section class="section media-split">
-        <figure class="media-panel portrait">
-          <img src="assets/images/biblia2.jpeg" alt="Una integrante de la iglesia sostiene su Biblia abierta durante la reunión" width="1080" height="1920" loading="lazy" />
-        </figure>
-        <div class="media-copy">
-          <p class="kicker">La Palabra al centro</p>
-          <h2>Claridad, reverencia y cuidado bíblico.</h2>
-          <p>El sitio debe reflejar nuestra prioridad como iglesia: la Palabra de Dios guiando la adoración, la comunión y el servicio.</p>
+        <div class="lista-abrible" data-revela>
+          <details name="conviccion" open><summary>Predicación expositiva</summary><p>Procuramos que los sermones nazcan directamente de las Escrituras, explicando con fidelidad el texto y su aplicación.</p></details>
+          <details name="conviccion"><summary>Membresía en la iglesia local</summary><p>La membresía expresa nuestro pacto de caminar juntos en obediencia, amor, servicio y cuidado pastoral.</p></details>
+          <details name="conviccion"><summary>Discipulado y consejería</summary><p>Acompañamos a los creyentes desde las Sagradas Escrituras para crecer en doctrina, carácter y obediencia.</p></details>
+          <details name="conviccion"><summary>Modelo bíblico de la familia</summary><p>Deseamos edificar familias que crezcan bajo el modelo establecido por Dios en Su Palabra.</p></details>
+          <details name="conviccion"><summary>Disciplina en la iglesia</summary><p>Practicamos la disciplina como una expresión de amor que busca restauración, pureza y fidelidad al evangelio.</p></details>
+          <details name="conviccion"><summary>Liderazgo bíblico de ancianos</summary><p>Afirmamos el cuidado de la iglesia por hombres llamados y capacitados para pastorear bajo la autoridad de Cristo.</p></details>
         </div>
       </section>
 
-      <section class="section">
-        <div class="section-heading">
-          <p class="kicker">Reuniones</p>
-          <h2>Ven este domingo</h2>
-        </div>
-        <div class="card-grid three">
-          <article class="info-card">
-            <span class="card-number">01</span>
-            <h3>Domingo en la mañana</h3>
-            <p class="schedule-lines"><span>Oración · 8:30 a.m. a 9:00 a.m.</span><span>Escuela dominical · 9:00 a.m. a 10:00 a.m.</span><span>Salón de la amistad · 10:00 a.m. a 10:30 a.m.</span></p>
-          </article>
-          <article class="info-card">
-            <span class="card-number">02</span>
-            <h3>Culto de adoración</h3>
-            <p>Domingos · 10:30 a.m. a 12:30 p.m. · Adoración congregacional, oración y predicación expositiva.</p>
-          </article>
-          <article class="info-card">
-            <span class="card-number">03</span>
-            <h3>Culto de oración</h3>
-            <p>Último miércoles de cada mes · 6:30 p.m. a 8:00 p.m. · Oración como iglesia.</p>
-          </article>
-        </div>
+      <section class="bloque" aria-labelledby="mensajes-titulo">
+        <h2 id="mensajes-titulo" data-revela>Escucha la Palabra predicada</h2>
+        <div class="estreno"><p><a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Escucha las predicaciones recientes en nuestro canal de YouTube.</a></p></div>
+        <div class="mensajes fila-deslizable"></div>
+        <div class="actions" data-revela><a class="btn btn-linea" href="predicaciones/">Ver todas las predicaciones</a></div>
       </section>
 
-      <section class="prayer-feature prayer-motion" data-scroll-cinema aria-label="Oración congregacional">
-        <img src="assets/images/oracion_horizontal.jpeg" alt="Uno de los líderes de la iglesia dirige un tiempo de oración congregacional" width="1920" height="1080" loading="lazy" />
-        <div class="prayer-feature-copy">
-          <p class="kicker">Oramos juntos</p>
-          <h2>Dependemos de Dios en cada paso.</h2>
-          <p>La oración congregacional acompaña nuestra adoración, enseñanza y vida como iglesia.</p>
-          <p class="prayer-schedule">Culto de oración · Último miércoles de cada mes · 6:30 p.m.</p>
-        </div>
-      </section>
-
-      <section class="section section-muted photo-story" aria-labelledby="vida-title">
-        <div class="section-heading">
-          <p class="kicker">Vida congregacional</p>
-          <h2 id="vida-title">Aprendemos, adoramos y crecemos juntos.</h2>
-        </div>
-        <div class="photo-story-grid motion-gallery" data-motion-gallery>
-          <figure class="photo-story-card photo-story-card-class">
-            <img src="assets/images/clase2.jpeg" alt="Miembros de la iglesia participan en una clase bíblica" width="1920" height="1080" loading="lazy" />
-            <figcaption>Formados en la Palabra</figcaption>
-          </figure>
-          <figure class="photo-story-card">
-            <img src="assets/images/canto1.jpeg" alt="Un músico guía el canto congregacional desde el púlpito" width="1080" height="1352" loading="lazy" />
-            <figcaption>Adoración reverente</figcaption>
-          </figure>
-          <figure class="photo-story-card">
-            <img src="assets/images/jacob.jpeg" alt="Una madre sostiene a su hijo durante la reunión de la iglesia" width="1920" height="1080" loading="lazy" />
-            <figcaption>Una familia de fe</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section section-muted" id="distintivos">
-        <div class="section-heading">
-          <p class="kicker">Distintivos</p>
-          <h2>Convicciones que cuidamos</h2>
-          <p class="section-lede">Una lectura breve para orientarte. Puedes profundizar en Nosotros y en la declaración doctrinal.</p>
-        </div>
-        <div class="card-grid three">
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/predicacion.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Predicación Expositiva</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Predicación Expositiva</h3>
-                <p>Procuramos que los sermones nazcan directamente de las Escrituras, explicando con fidelidad el texto y su aplicación.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/discipulado.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Membresía local</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Membresía en la iglesia local</h3>
-                <p>La membresía expresa nuestro pacto de caminar juntos en obediencia, amor, servicio y cuidado pastoral.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/comunidad.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Discipulado y Consejería</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Discipulado y Consejería</h3>
-                <p>Acompañamos a los creyentes desde las Sagradas Escrituras para crecer en doctrina, carácter y obediencia.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/mision.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Familia bíblica</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Modelo Bíblico de la Familia</h3>
-                <p>Deseamos edificar familias que crezcan bajo el modelo establecido por Dios en Su Palabra.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/comunidad.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Disciplina en la iglesia</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Disciplina en la iglesia</h3>
-                <p>Practicamos la disciplina como una expresión de amor que busca restauración, pureza y fidelidad al evangelio.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-          <article class="icon-card distinctive-card flip-card" tabindex="0">
-            <div class="flip-card-inner">
-              <div class="flip-card-face flip-card-front">
-                <img src="assets/icons/mision.svg" alt="" width="54" height="54" loading="lazy" />
-                <h3>Liderazgo de ancianos</h3>
-                <p class="flip-hint">Ver distintivo</p>
-              </div>
-              <div class="flip-card-face flip-card-back">
-                <h3>Liderazgo bíblico de ancianos</h3>
-                <p>Afirmamos el cuidado de la iglesia por hombres llamados y capacitados para pastorear bajo la autoridad de Cristo.</p>
-                <a class="card-link" href="nosotros/#distintivos">Leer más</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="sermon-feature" aria-labelledby="predicaciones-title">
-        <div class="sermon-feature-copy">
-          <p class="kicker">Predicaciones</p>
-          <h2 id="predicaciones-title">Escucha mensajes recientes y estudia con nosotros.</h2>
-          <p>El archivo se actualiza desde el canal actual de la iglesia para mostrar primero el último mensaje publicado.</p>
-          <a class="btn btn-light" href="predicaciones/">Abrir predicaciones</a>
-        </div>
-        <div class="sermon-list compact" data-sermons-list data-limit="2" data-empty="Visita nuestro canal para escuchar las predicaciones recientes.">
-          <p class="sermon-empty"><a href="https://www.youtube.com/@comunidaddegraciaenvigado4810" target="_blank" rel="noreferrer">Visita nuestro canal para escuchar las predicaciones recientes.</a></p>
-        </div>
-      </section>
-
-      <section class="section split-section">
+      <section class="bloque servicio" style="padding-top: 0">
+        <figure class="aura" data-revela><img src="assets/images/web/domingo-amistad-640.webp" srcset="assets/images/web/domingo-amistad-640.webp 640w, assets/images/web/domingo-amistad-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 40vw" alt="Hermanas de la iglesia leen juntas la Biblia" width="1000" height="1778" loading="lazy" /></figure>
         <div>
-          <p class="kicker">Ministerios</p>
-          <h2>Servimos para edificar a la iglesia.</h2>
-          <p>Somos una familia de fe que acoge, enseña y sirve, con el deseo genuino de vivir para la gloria de Dios. Cada espacio existe para formar discípulos y cuidar el evangelio.</p>
-        </div>
-        <div class="mini-list">
-          <a href="ministerios/">Ver ministerios</a>
-          <a href="recursos/">Explorar recursos</a>
+          <h2 data-revela>Servimos para edificar a la iglesia</h2>
+          <p class="nombres" data-revela><span>Niños</span><span>Familias</span><span>Grupos</span><span>Discipulado</span></p>
+          <div class="actions" data-revela><a class="btn btn-linea" href="ministerios/">Conoce los ministerios</a></div>
         </div>
       </section>
 
-      <section class="visit-cta">
-        <div>
-          <p class="kicker">Planifica tu visita</p>
-          <h2>Te esperamos este domingo.</h2>
-          <p>Nos reunimos en Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia. Serás recibido con claridad, reverencia y disposición para acompañarte.</p>
-        </div>
-        <a class="btn btn-primary" href="visitanos/">Cómo llegar</a>
+      <section class="bloque cierre">
+        <svg viewBox="0 0 179.1 170" aria-hidden="true"><g transform="translate(-8796.7237 -7673.2608)"><path d="m 8892.6456,7673.3592 c 0.052,-1.6414 -0.819,17.2772 -1.1131,53.4076 -0.3393,41.6675 -0.3687,46.8502 6.2028,60.7787 0.4201,-0.067 0.8364,-0.1365 1.2469,-0.2072 1.5427,-0.2657 2.6396,-0.4198 3.6592,-0.3902 1.0796,0.032 2.0762,0.3515 2.8836,0.94 1.3315,0.9702 2.1464,2.7386 1.7177,4.5439 -0.3269,1.3774 -1.2514,2.4511 -2.4159,3.0045 -0.7867,0.3737 -1.6247,0.5247 -2.4851,0.5369 4.0622,6.526 9.214,12.923 15.429,19.1477 6.245,6.2546 9.7825,9.0697 12.8339,10.2123 0.9222,0.3452 3.0151,0.5476 4.6503,0.4526 2.4118,-0.142 3.2774,-0.4824 4.5842,-1.803 1.9213,-1.9411 2.3957,-4.0485 1.4919,-6.6259 -0.9806,-2.7965 -2.6812,-4.4592 -13.3464,-13.0483 -17.8873,-14.4064 -24.4875,-22.4611 -28.0443,-34.2238 -0.6995,-2.3138 -4.3407,-17.9595 -6.5355,-79.6762 -0.3224,-9.0698 -0.7942,-15.9647 -0.7592,-17.0496 z m -14.1764,0.1312 c -0.7557,21.108 -1.0025,37.6733 -1.5363,48.9309 -0.665,24.7585 -3.6126,44.7707 -8.2553,54.6333 -4.7829,10.1612 -11.7069,17.4037 -29.3408,30.6912 -6.7761,5.1061 -8.7933,7.7613 -8.7933,11.5755 0,2.9569 1.1296,4.6551 3.9129,5.8839 v 0 c 5.5136,2.4337 11.8126,-1.2865 22.4947,-13.2855 4.978,-5.5917 9.0323,-10.8427 12.2773,-15.9623 -0.3662,0.012 -0.6787,0 -1.0118,-0.037 -1.3944,-0.1453 -2.8989,-0.8048 -3.7243,-2.2965 -0.7425,-1.342 -0.76,-2.9873 0,-4.3362 0,0 0.01,-0.01 0.011,-0.014 0.6106,-1.0704 1.5899,-1.7279 2.5973,-2.0645 0.6926,-0.2311 1.4571,-0.3099 2.3171,-0.2563 0.8372,0.052 1.8165,0.202 3.2748,0.4501 0.4043,0.069 0.7941,0.1338 1.1725,0.1958 2.5695,-5.4181 4.2754,-10.8176 5.2591,-16.4589 1.4117,-8.0955 2.9401,-20.5671 0.909,-57.5102 -0.7179,-13.3846 -0.6543,-26.8563 -1.5648,-40.1397 z m -14.7365,35.9472 -0.801,9.5033 c -1.4515,17.2225 -3.8746,29.39 -7.2507,36.4096 -2.538,5.2767 -7.7637,11.7439 -12.159,15.0482 -7.0637,5.3105 -17.9218,10.9753 -36.8634,19.2319 -7.363,3.2096 -9.9342,5.8905 -9.9342,10.3586 0,2.1784 2.1705,5.109 4.0705,5.4952 v 0 c 2.5808,0.5236 5.8754,-0.381 10.7404,-2.9491 26.9192,-14.2093 43.1884,-28.326 48.4518,-42.0419 2.8523,-7.434 3.3393,-11.8256 3.5471,-32.0497 z m 43.0888,0.5751 c -0.3992,0.2464 -0.1955,8.7757 0.599,25.1391 1.0119,20.8304 4.0897,29.385 14.4218,40.0792 3.1801,3.2914 8.0874,7.7204 10.9053,9.8418 6.9973,5.2675 19.2631,12.9361 27.559,17.2304 4.6955,2.4304 7.5167,3.5621 8.8811,3.5621 6.108,0 8.6145,-5.8475 4.6613,-10.8732 -1.7828,-2.2663 -4.3943,-3.7125 -16.2104,-8.9783 -24.0641,-10.7234 -34.1118,-17.7566 -40.2518,-28.175 -4.4777,-7.5976 -8.1958,-23.1095 -9.5493,-39.8374 -0.3649,-4.5136 -0.8236,-8.1093 -1.016,-7.9887 z" /><path class="cierre-cruz" d="m 8886.2178,7767.4427 c -0.4089,-0.1003 -0.8471,-0.099 -1.2723,0.026 -3.178,1.2589 -2.2423,5.5587 -1.8951,8.1829 0.7258,5.6982 1.2507,11.5642 1.367,14.9559 -0.1034,-0.027 -0.1847,-0.039 -0.2945,-0.056 -0.2259,-0.035 -0.5346,-0.073 -0.9064,-0.1094 -4.0371,-0.3947 -6.6453,-0.7425 -10.7653,-1.4433 -1.4489,-0.2466 -2.3955,-0.387 -3.1251,-0.4322 -0.7296,-0.046 -1.2793,0.018 -1.7707,0.1827 -0.7385,0.2468 -1.3713,0.6976 -1.7497,1.3609 -0.457,0.8113 -0.4492,1.8656 0.011,2.6927 0.512,0.9252 1.4875,1.3964 2.5572,1.5079 0.9052,0.093 1.4926,0.035 4.3132,-0.4455 3.3833,-0.5769 6.6518,-1.0067 9.8716,-1.3007 0.4606,-0.042 0.8929,-0.087 1.2239,-0.1248 0.1655,-0.019 0.3042,-0.037 0.4144,-0.051 0.055,-0.011 0.1023,-0.015 0.1472,-0.023 0.015,0 0.059,-0.017 0.071,-0.018 0.011,2.1202 -0.1151,7.6976 -0.4038,16.0383 -0.1076,3.1096 -0.3432,8.4173 -0.4626,10.4613 -0.034,0.599 -0.1101,1.9093 -0.1662,2.9133 -0.1369,2.4162 -0.4652,7.2509 -0.6266,9.2319 -0.072,0.8877 -0.2052,2.5283 -0.2966,3.6461 -0.2726,3.3418 -0.2339,4.8201 0.2924,6.145 1.3198,3.3237 5.256,3.1484 6.0848,-1.1065 0.1914,-0.984 0.1859,-2.3846 0.046,-4.0915 -0.872,-10.6661 -1.0854,-14.3915 -1.5582,-27.4107 -0.074,-2.0436 -0.1918,-5.2791 -0.263,-7.1895 v 0 c -0.071,-1.9072 -0.1591,-4.416 -0.1955,-5.5681 -0.038,-1.1588 -0.082,-2.4366 -0.1012,-2.871 0,-0.026 0.012,-0.1667 0.011,-0.196 0,8e-4 0.011,0 0.013,0 0.3753,0.099 0.7479,0.1146 1.5625,0.1848 0.7385,0.064 1.7412,0.1629 2.1935,0.2161 4.0175,0.4712 5.836,0.7267 8.6623,1.2227 0.9046,0.1589 1.8581,0.3102 2.2796,0.3498 1.0476,0.098 1.9613,0 2.7255,-0.3587 0.7641,-0.3632 1.3583,-1.0637 1.5626,-1.9243 0.2572,-1.083 -0.2335,-2.1898 -1.1041,-2.8241 -0.5462,-0.3975 -1.2278,-0.6304 -2.061,-0.6549 -0.8338,-0.024 -1.8574,0.1083 -3.3732,0.3698 -3.9659,0.6833 -8.6941,1.3107 -11.9115,1.5813 -0.1819,0.015 -0.3041,0.031 -0.4542,0.063 0.044,-1.2519 0.07,-2.4147 0.2439,-4.5058 0.2493,-3.0038 0.602,-6.4773 0.9675,-9.3366 0.056,-0.4417 0.1785,-1.3899 0.2691,-2.1047 v 0 c 0.2101,-1.65 0.3037,-3.2053 0.1598,-4.1783 v 0 c -0.1463,-0.9952 -0.5529,-1.8495 -1.186,-2.4211 -0.3166,-0.2857 -0.6972,-0.4893 -1.1062,-0.5901 z" /></g></svg>
+        <h2 data-revela>Te esperamos este domingo</h2>
+        <p class="entrada" data-revela>Nos reunimos en Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia. <span data-faltan></span></p>
+        <div class="actions" data-revela><a class="btn" href="visitanos/">Planifica tu visita</a><a class="btn btn-linea" href="https://www.google.com/maps/search/?api=1&amp;query=Cl.%2030%20Sur%20%2343a%20-%2062%2C%20Envigado%2C%20Antioquia" target="_blank" rel="noreferrer">Cómo llegar</a></div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <img src="assets/logos/marfil_texto.png" alt="Sendas de Gracia, Iglesia Bíblica" class="footer-brand" width="170" height="168" />
-      <nav aria-label="Enlaces del footer">
+      <a class="brand" href="./">
+        <img src="assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav aria-label="Enlaces del pie">
         <a href="nosotros/">Nosotros</a>
         <a href="predicaciones/">Predicaciones</a>
         <a href="ministerios/">Ministerios</a>
+        <a href="recursos/">Recursos</a>
         <a href="visitanos/">Visítanos</a>
       </nav>
-      <p class="footer-note">Domingos 10:30 a.m. · Cl. 30 Sur #43a - 62, Envigado · +57 350 2152394</p>
+      <address>
+        <span>Domingos, 10:30&nbsp;a.&nbsp;m.</span>
+        <span>Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia</span>
+        <a href="https://wa.me/573502152394?text=Hola%2C%20estoy%20interesado%20en%20asistir%20a%20una%20reuni%C3%B3n%20de%20Sendas%20de%20Gracia.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noreferrer">WhatsApp +57 350 215 2394</a>
+        <a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Canal de YouTube</a>
+      </address>
     </footer>
 
-    <script src="assets/site.js?v=20260611-titles6" defer></script>
+    <script src="assets/site.js?v=senda-6" defer></script>
+    <script src="assets/senda.js?v=senda-6" defer></script>
   </body>
 </html>

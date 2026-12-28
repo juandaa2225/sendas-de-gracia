@@ -1,0 +1,549 @@
+/* "La senda": portada y recorrido del domingo. */
+
+:root {
+  /* Eje vertical que comparten el emblema de la portada y la senda dorada. */
+  --eje: 52vw;
+}
+
+/* ---------- Portada ---------- */
+
+.portada {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  min-height: max(640px, 100svh);
+  padding: 130px var(--margen) clamp(40px, 7vh, 76px);
+  overflow: clip;
+  background: var(--forest-deep);
+  color: var(--ivory);
+}
+
+.portada-foto {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+}
+
+.portada-foto img {
+  width: 100%;
+  height: 112%;
+  object-fit: cover;
+  object-position: 42% 34%;
+}
+
+.portada-velo {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background:
+    linear-gradient(0deg, rgba(16, 37, 27, 0.92) 0%, rgba(16, 37, 27, 0) 46%),
+    linear-gradient(180deg, rgba(16, 37, 27, 0.72) 0%, rgba(16, 37, 27, 0) 30%),
+    linear-gradient(90deg, rgba(16, 37, 27, 0.95) 0%, rgba(16, 37, 27, 0.84) 34%, rgba(23, 51, 41, 0.4) 66%, rgba(23, 51, 41, 0.3) 100%);
+}
+
+.portada-luz {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -2;
+  width: 900px;
+  height: 900px;
+  margin: -450px 0 0 -450px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(240, 211, 146, 0.3), rgba(232, 207, 148, 0.1) 48%, transparent);
+  transform: translate3d(calc(var(--eje) + 6vw), 40vh, 0);
+  pointer-events: none;
+}
+
+.portada-emblema {
+  position: absolute;
+  z-index: -1;
+  bottom: 9%;
+  left: var(--eje);
+  width: auto;
+  height: 70%;
+  transform: translateX(-49.7%);
+  overflow: visible;
+  pointer-events: none;
+}
+
+.portada-chispas {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hoja {
+  fill: url(#hoja-luz);
+  stroke: var(--gold-light);
+  stroke-opacity: 0.6;
+  stroke-width: 0.28;
+}
+
+.espada {
+  fill: var(--gold);
+}
+
+.portada-hilo {
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+  left: var(--eje);
+  width: 2px;
+  height: 9%;
+  margin-left: -1px;
+  background: var(--gold);
+  transform-origin: top;
+}
+
+.portada-texto {
+  max-width: min(660px, 47vw);
+}
+
+.portada h1 {
+  margin: 0 0 22px;
+  color: var(--ivory);
+  font-size: clamp(50px, 6.7vw, 112px);
+  font-weight: 600;
+  line-height: 0.94;
+  letter-spacing: -0.018em;
+}
+
+.portada h1 span {
+  display: block;
+}
+
+.portada-lema {
+  max-width: 17.5em;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(22px, 1.9vw, 30px);
+  font-weight: 500;
+  line-height: 1.22;
+}
+
+.portada .actions {
+  margin-top: 32px;
+}
+
+.portada-reunion {
+  position: absolute;
+  right: var(--margen);
+  bottom: clamp(40px, 7vh, 76px);
+  text-align: right;
+}
+
+.portada-reunion p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.portada-reunion strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.3vw, 36px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.hora {
+  white-space: nowrap;
+}
+
+.portada-reunion [data-faltan] {
+  color: var(--gold-light);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Tu domingo: la mañana aclara mientras se avanza ---------- */
+
+.domingo {
+  --fondo: #10251b;
+  --tinta: #f7f3ea;
+  --acento: #e8cf94;
+  position: relative;
+  background: var(--fondo);
+  color: var(--tinta);
+  transition: background-color 900ms ease, color 600ms ease;
+}
+
+.domingo[data-hora="1"] {
+  --fondo: #173329;
+}
+
+.domingo[data-hora="2"] {
+  --fondo: #e2d8c8;
+  --tinta: #173329;
+  --acento: #6f5524;
+}
+
+.domingo[data-hora="3"] {
+  --fondo: #f7f3ea;
+  --tinta: #173329;
+  --acento: #76592a;
+}
+
+.domingo-lampara {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  align-content: center;
+  min-height: 88svh;
+  padding: 80px var(--margen);
+}
+
+.domingo-lampara blockquote {
+  max-width: min(12.5em, 100%);
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(40px, 5vw, 80px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.04;
+}
+
+.domingo-lampara blockquote p {
+  max-width: 47vw;
+  margin: 0;
+}
+
+.domingo-lampara cite {
+  display: block;
+  margin-top: 22px;
+  color: var(--acento);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-style: normal;
+}
+
+.domingo-camino {
+  position: relative;
+  display: grid;
+  grid-template-columns: calc(var(--eje) - 60px) minmax(0, 1fr);
+}
+
+.domingo-escena {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100svh;
+  overflow: clip;
+}
+
+.domingo-escena figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 1100ms var(--curva);
+}
+
+.domingo-escena figure:first-child,
+.domingo-escena figure.is-vista {
+  clip-path: inset(0);
+}
+
+.domingo-escena img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.12);
+  transition: transform 1800ms var(--curva);
+}
+
+.domingo-escena figure.is-vista img {
+  transform: none;
+}
+
+.domingo-escena figure:nth-child(2) img {
+  object-position: 58% 50%;
+}
+
+/* Aura verde del sitio: veladura continua desde el contenedor. */
+.domingo-escena figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(200deg, rgba(23, 51, 41, 0.12), rgba(23, 51, 41, 0.42));
+}
+
+.domingo-paradas {
+  position: relative;
+  margin: 0;
+  padding: 0 var(--margen) 0 132px;
+  list-style: none;
+}
+
+.domingo-paradas li {
+  display: grid;
+  align-content: center;
+  min-height: 100svh;
+}
+
+.domingo-paradas time {
+  color: var(--acento);
+  font-family: var(--serif);
+  font-size: clamp(84px, 11vw, 184px);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 500;
+  line-height: 0.86;
+  letter-spacing: -0.04em;
+}
+
+.domingo-paradas h3 {
+  margin: 18px 0 12px;
+  font-family: var(--serif);
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.domingo-paradas p {
+  max-width: 27em;
+  margin: 0;
+  font-size: clamp(17px, 1.35vw, 20px);
+}
+
+.domingo-paradas .actions {
+  margin-top: 28px;
+}
+
+.domingo-senda {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.domingo-senda path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 2;
+}
+
+.domingo-senda .senda-huella {
+  stroke-opacity: 0.28;
+}
+
+.domingo-senda circle {
+  fill: var(--gold-light);
+  stroke: var(--gold);
+  stroke-width: 2;
+}
+
+.domingo-senda .senda-halo {
+  fill: url(#senda-luz);
+  stroke: none;
+}
+
+.domingo-miercoles {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: end;
+  gap: 18px var(--margen);
+  padding: 52px var(--margen);
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+.domingo-miercoles strong {
+  display: block;
+  margin-bottom: 12px;
+  font: 500 clamp(28px, 2.8vw, 44px) / 1.1 var(--serif);
+}
+
+/* ---------- Entrada ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .portada-foto {
+    animation: foto-abre 2000ms 350ms var(--curva) both;
+  }
+
+  .portada-foto img {
+    animation: foto-asienta 3200ms 350ms var(--curva) both;
+  }
+
+  .hoja {
+    stroke-dasharray: 1;
+    animation:
+      hoja-traza 1700ms var(--retraso, 0ms) var(--curva) both,
+      hoja-llena 1500ms calc(var(--retraso, 0ms) + 800ms) ease both;
+  }
+
+  .espada {
+    transform-box: fill-box;
+    transform-origin: top;
+    animation: espada-baja 1100ms 1000ms var(--curva) both;
+  }
+
+  .portada-hilo {
+    animation: hilo-baja 700ms 1900ms ease-out both;
+  }
+
+  .portada h1 span {
+    animation: sube 1000ms var(--retraso, 0ms) var(--curva) both;
+  }
+}
+
+@keyframes foto-abre {
+  from { clip-path: inset(0 calc(100% - var(--eje)) 0 var(--eje)); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes foto-asienta {
+  from { transform: scale(1.14); }
+}
+
+@keyframes hoja-traza {
+  from { stroke-dashoffset: 1; stroke-opacity: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes hoja-llena {
+  from { fill-opacity: 0; }
+}
+
+@keyframes espada-baja {
+  from { clip-path: inset(0 0 100% 0); transform: translateY(-14px); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes hilo-baja {
+  from { transform: scaleY(0); }
+}
+
+@keyframes sube {
+  from { transform: translateY(28px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .domingo,
+  .domingo-escena figure,
+  .domingo-escena img {
+    transition: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .portada-foto img {
+    object-position: 62% 34%;
+  }
+}
+
+/* ---------- Móvil ---------- */
+
+@media (max-width: 820px) {
+  :root {
+    --eje: 23vw;
+  }
+
+  .portada {
+    min-height: max(740px, 100svh);
+    padding-bottom: 34px;
+  }
+
+  .portada-foto img {
+    height: 66%;
+    object-position: 50% 34%;
+  }
+
+  .portada-velo {
+    background:
+      linear-gradient(180deg, rgba(16, 37, 27, 0.7) 0%, rgba(16, 37, 27, 0.08) 26%, rgba(16, 37, 27, 0.2) 36%, #10251b 62%);
+  }
+
+  .portada-emblema {
+    top: 10%;
+    bottom: auto;
+    height: 27%;
+  }
+
+  .portada-hilo {
+    display: none;
+  }
+
+  .portada-texto {
+    max-width: none;
+  }
+
+  .portada h1 {
+    font-size: clamp(44px, 13.4vw, 76px);
+  }
+
+  .portada .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .portada .btn {
+    padding-inline: 10px;
+  }
+
+  .portada-reunion {
+    position: static;
+    margin-top: 24px;
+    text-align: left;
+  }
+
+  .domingo-lampara {
+    min-height: 74svh;
+    padding-left: 62px;
+  }
+
+  .domingo-lampara blockquote p {
+    max-width: none;
+  }
+
+  .domingo-camino {
+    display: block;
+  }
+
+  .domingo-escena {
+    top: var(--cabeza);
+    height: 40svh;
+    z-index: 1;
+  }
+
+  .domingo-paradas {
+    padding: 0 var(--margen) 0 62px;
+  }
+
+  .domingo-paradas li {
+    min-height: 58svh;
+    align-content: start;
+    padding-top: 44px;
+  }
+
+  .domingo-escena img {
+    object-position: 50% 22%;
+  }
+
+  .domingo-miercoles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .domingo-paradas time {
+    font-size: 92px;
+  }
+}
+
+
+@media (max-width: 359px) {
+  .portada-foto img {
+    object-position: 50% 0;
+    transform-origin: 50% 0;
+  }
+
+  .portada h1 {
+    font-size: 38px;
+  }
+}

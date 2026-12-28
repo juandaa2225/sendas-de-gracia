@@ -3,86 +3,147 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Conoce la identidad, convicciones y vida comunitaria de Sendas de Gracia." />
     <title>Nosotros · Sendas de Gracia</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="../assets/logos/verde.png" type="image/png" />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260611-whatsapp" />
+    <meta name="description" content="Conoce la identidad, convicciones y vida comunitaria de Sendas de Gracia, iglesia bíblica en Envigado." />
+    <meta property="og:title" content="Nosotros · Sendas de Gracia" />
+    <meta property="og:description" content="Conoce la identidad, convicciones y vida comunitaria de Sendas de Gracia, iglesia bíblica en Envigado." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta name="theme-color" content="#10251b" />
+    <link rel="icon" href="../assets/icons/logo-verde.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=senda-6" />
   </head>
   <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
     <header class="site-header">
-      <a class="brand" href="../" aria-label="Sendas de Gracia">
-        <img src="../assets/logos/verde.png" alt="" class="brand-logo" width="54" height="54" />
-        <span class="brand-lockup"><span class="brand-subtitle">Iglesia Bíblica</span><span class="brand-title"><span>Sendas</span><span class="brand-title-small">de</span><span>Gracia</span></span></span>
+      <a class="brand" href="../">
+        <img src="../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
       </a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">☰</button>
-      <nav class="site-nav" aria-label="Navegación principal">
-        <div class="nav-dropdown nav-dropdown-link">
-          <a class="nav-dropdown-toggle" href="./" aria-current="page">Nosotros</a>
-          <div class="nav-dropdown-menu">
-            <a href="#distintivos">Distintivos</a>
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <div class="nav-grupo">
+          <a href="../nosotros/" aria-current="page">Nosotros</a>
+          <div>
+            <a href="../nosotros/#distintivos">Distintivos</a>
             <a href="../recursos/declaracion-doctrinal/">Declaración doctrinal</a>
           </div>
         </div>
         <a href="../predicaciones/">Predicaciones</a>
         <a href="../ministerios/">Ministerios</a>
-        <div class="nav-dropdown">
-          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Recursos</button>
-          <div class="nav-dropdown-menu">
-            <a href="../recursos/blog/">Blog</a>
-          </div>
-        </div>
+        <a href="../recursos/">Recursos</a>
         <a href="../visitanos/">Visítanos</a>
       </nav>
-      <a class="header-cta" href="../visitanos/">Planifica tu visita</a>
+      <a class="btn" href="../visitanos/">Planifica tu visita</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
     </header>
-    <main>
-      <section class="page-hero">
-        <p class="kicker">Nosotros</p>
-        <h1>Una iglesia formada por la Palabra y sostenida por la gracia.</h1>
-        <p>Existimos para conocer a Dios, adorarle con reverencia, servir a Su pueblo y anunciar el evangelio con fidelidad.</p>
+
+    <main id="contenido">
+      <section class="cabecera sobre-verde">
+        <figure class="cabecera-foto aura"><img src="../assets/images/web/clase-800.webp" srcset="../assets/images/web/clase-800.webp 800w, ../assets/images/web/clase-1600.webp 1600w" sizes="100vw" alt="Un maestro enseña una clase bíblica en Sendas de Gracia" width="1600" height="900" fetchpriority="high" /></figure>
+        <svg class="cabecera-filo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="filo-ancho"><path d="M42 0C41 40 36 66 0 100" /><path d="M39 0C38 38 32 63 -5 96" /></g><g class="filo-movil"><path d="M0 100C30 80 70 72 100 70" /><path d="M0 104C30 84 70 76 100 74" /></g></svg>
+        <h1>Una iglesia formada por la Palabra y sostenida por la gracia</h1>
+        <p class="entrada">Existimos para conocer a Dios, adorarle con reverencia, servir a Su pueblo y anunciar el evangelio con fidelidad.</p>
       </section>
-      <section class="section split-section">
-        <div>
-          <p class="kicker">Identidad</p>
-          <h2>Creemos que Cristo edifica Su iglesia por medio de Su Palabra.</h2>
-        </div>
-        <p>Sendas de Gracia existe para guiar a las personas hacia una relación real con Jesús. Somos una familia de fe que acoge, enseña y sirve, con el deseo genuino de vivir para la gloria de Dios.</p>
-      </section>
-      <section class="section media-split reverse">
-        <figure class="media-panel portrait">
-          <img src="../assets/images/predica4.jpeg" alt="Predicación de la Palabra desde el púlpito de Sendas de Gracia" width="1080" height="1920" loading="lazy" />
-        </figure>
-        <div class="media-copy">
-          <p class="kicker">Nuestra vida común</p>
-          <h2>Doctrina, comunidad y servicio conectados.</h2>
-          <p>Los distintivos orientan cómo adoramos, cuidamos a las familias y caminamos juntos.</p>
-          <a class="btn btn-outline" href="../recursos/declaracion-doctrinal/">Leer declaración doctrinal</a>
+
+      <section class="bloque familia">
+        <h2 class="iluminado">Creemos que Cristo edifica Su iglesia por medio de Su Palabra.</h2>
+        <div class="familia-texto" data-revela>
+          <p class="entrada">Sendas de Gracia existe para guiar a las personas hacia una relación real con Jesús. Somos una familia de fe que acoge, enseña y sirve, con el deseo genuino de vivir para la gloria de Dios.</p>
         </div>
       </section>
-      <section class="section section-muted" id="distintivos">
-        <div class="section-heading">
-          <p class="kicker">Distintivos</p>
-          <h2>Convicciones que forman nuestra vida</h2>
-          <p class="section-lede">Aquí está el detalle pastoral completo de cada distintivo.</p>
+
+      <section id="distintivos" aria-labelledby="distintivos-titulo">
+        <div class="bloque" style="padding-top: 0">
+          <h2 id="distintivos-titulo" data-revela>Convicciones que forman nuestra vida</h2>
+          <p class="entrada" data-revela>Los distintivos orientan cómo adoramos, cuidamos a las familias y caminamos juntos.</p>
         </div>
-        <div class="card-grid three detail-card-grid">
-          <article class="info-card distinctive-card detail-card"><span class="card-number">01</span><h3>Predicación Expositiva</h3><p>La Palabra guía la predicación y la aplicación para la vida de la iglesia.</p><div class="card-detail"><p>Creemos que Dios habla hoy a través de Su Palabra. Por eso procuramos predicar sermones que nacen directamente de las Escrituras, explicando con fidelidad lo que el texto dice, su contexto y su aplicación.</p><p>“Prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina” (2 Timoteo 4:2).</p></div></article>
-          <article class="info-card distinctive-card detail-card"><span class="card-number">02</span><h3>Membresía en la iglesia local</h3><p>La membresía expresa nuestro pacto de caminar juntos en Cristo.</p><div class="card-detail"><p>Creemos que ser parte de una comunidad local es un llamado bíblico a vivir la fe de manera comprometida y responsable, bajo la enseñanza de la Palabra y el cuidado pastoral.</p><p>“Así nosotros, siendo muchos, somos un cuerpo en Cristo, y todos miembros los unos de los otros” (Romanos 12:5).</p></div></article>
-          <article class="info-card distinctive-card detail-card"><span class="card-number">03</span><h3>Discipulado y Consejería</h3><p>Acompañamos a los creyentes desde las Escrituras.</p><div class="card-detail"><p>La Biblia es inspirada por Dios, inerrante, autoritativa y suficiente. Por eso discipulamos y aconsejamos desde las Sagradas Escrituras.</p><p>Promovemos un acompañamiento intencional para crecer en doctrina, carácter, obediencia y servicio.</p></div></article>
-          <article class="info-card distinctive-card detail-card"><span class="card-number">04</span><h3>Modelo Bíblico de la Familia</h3><p>Deseamos edificar hogares bajo el orden de Dios.</p><div class="card-detail"><p>En medio de una cultura hostil al orden y la verdad, buscamos edificar familias bajo el modelo establecido en las Escrituras.</p><p>Afirmamos la responsabilidad de los padres de instruir a sus hijos en la Palabra de Dios.</p></div></article>
-          <article class="info-card distinctive-card detail-card"><span class="card-number">05</span><h3>Disciplina en la iglesia</h3><p>La disciplina busca restauración, pureza y fidelidad al evangelio.</p><div class="card-detail"><p>Creemos que el amor verdadero busca el bien del hermano. Por eso practicamos la disciplina como mandato de Cristo para cuidar la pureza de la iglesia y restaurar a quienes se apartan.</p><p>“Al que ama, el Señor disciplina” (Hebreos 12:6).</p></div></article>
-          <article class="info-card distinctive-card detail-card"><span class="card-number">06</span><h3>Liderazgo bíblico de ancianos</h3><p>Cristo cuida a Su iglesia por medio de pastores bíblicamente calificados.</p><div class="card-detail"><p>El Nuevo Testamento enseña que la dirección de la iglesia recae en hombres llamados y capacitados como ancianos. Este modelo reparte la carga ministerial y cuida la enseñanza, la disciplina y la vida espiritual del rebaño.</p><p>“Establecieses ancianos en cada ciudad, así como yo te mandé” (Tito 1:5).</p></div></article>
-        </div>
+        <ol class="capas">
+          <li style="--i: 0">
+            <h3>Predicación expositiva</h3>
+            <div>
+              <p class="capa-idea">La Palabra guía la predicación y la aplicación para la vida de la iglesia.</p>
+              <p>Creemos que Dios habla hoy a través de Su Palabra, y por eso nos esforzamos en predicar sermones que nacen directamente de las Escrituras, explicando con fidelidad lo que el texto dice, lo que significaba en su contexto original y cómo se aplica a nuestras vidas.</p>
+              <p>Esta manera de predicar honra la autoridad de la Biblia, protege a la iglesia de errores y alimenta a los creyentes con todo el consejo de Dios, formando discípulos maduros y obedientes. Como enseña el apóstol Pablo:</p>
+              <blockquote>“Te encarezco delante de Dios y del Señor Jesucristo…, que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina”<cite>2 Timoteo 4:1-2</cite></blockquote>
+            </div>
+          </li>
+          <li style="--i: 1">
+            <h3>Membresía en la iglesia local</h3>
+            <div>
+              <p class="capa-idea">La membresía expresa nuestro pacto de caminar juntos en Cristo.</p>
+              <p>Creemos que ser parte de una comunidad local es un llamado bíblico a vivir la fe de manera comprometida y responsable. La membresía expresa nuestra unión en Cristo y nuestro pacto de caminar juntos en obediencia, amor y servicio, sometiéndonos a la enseñanza de la Palabra y al cuidado pastoral.</p>
+              <p>Ser miembros de una iglesia local nos recuerda que somos un cuerpo que crece y se edifica en unidad. Como enseña la Escritura:</p>
+              <blockquote>“Así nosotros, siendo muchos, somos un cuerpo en Cristo, y todos miembros los unos de los otros”<cite>Romanos 12:5</cite></blockquote>
+            </div>
+          </li>
+          <li style="--i: 2">
+            <h3>Discipulado y consejería</h3>
+            <div>
+              <p class="capa-idea">Acompañamos a los creyentes desde las Escrituras.</p>
+              <p>La Biblia es la Palabra inspirada por Dios, inerrante, autoritativa y suficiente. Por esta razón, nuestra iglesia se caracteriza por discipular a los creyentes y aconsejar a los cristianos en el camino de la fe completamente desde las Sagradas Escrituras.</p>
+              <p>Creemos que seguir a Cristo implica aprender de Él cada día y acompañarnos unos a otros en el crecimiento espiritual. Por eso, promovemos el discipulado como un proceso intencional de enseñanza, formación y acompañamiento, y practicamos la consejería bíblica como una forma de aplicar la Palabra a las luchas y necesidades de la vida. La Escritura dice:</p>
+              <blockquote>“La palabra de Cristo more en abundancia en vosotros, enseñándoos y exhortándoos unos a otros en toda sabiduría”<cite>Colosenses 3:16</cite></blockquote>
+            </div>
+          </li>
+          <li style="--i: 3">
+            <h3>Modelo bíblico de la familia</h3>
+            <div>
+              <p class="capa-idea">Deseamos edificar hogares bajo el orden de Dios.</p>
+              <p>En el contexto de una cultura hostil al orden y la verdad, donde hay una completa confusión en cuanto a los roles del hombre y la mujer, nos enfocamos en edificar familias que crezcan bajo el modelo establecido en las Escrituras. La Biblia enseña que el esposo debe liderar con amor sacrificial y cuidado espiritual; la esposa, como ayuda idónea, debe caminar en respeto y apoyo, ambos en igual dignidad ante Dios.</p>
+              <p>Afirmamos la autoridad de los padres para instruir a sus hijos en la Palabra de Dios, pues la familia es el espacio ideal para el discipulado y la transmisión del evangelio de generación en generación. Como dice la Escritura:</p>
+              <blockquote>“Y estas palabras que yo te mando hoy… las repetirás a tus hijos”<cite>Deuteronomio 6:6-7</cite></blockquote>
+            </div>
+          </li>
+          <li style="--i: 4">
+            <h3>Disciplina en la iglesia</h3>
+            <div>
+              <p class="capa-idea">La disciplina busca restauración, pureza y fidelidad al evangelio.</p>
+              <p>Creemos que el amor verdadero busca el bien del hermano, y por eso practicamos la disciplina como un mandato de Cristo para cuidar la pureza de la iglesia y restaurar a quienes se apartan. Es una expresión de gracia que busca llamar al arrepentimiento y preservar el testimonio del evangelio.</p>
+              <p>La disciplina fortalece la unidad, protege a la congregación del pecado y refleja la santidad de Dios en medio de Su pueblo. Como nos recuerda la Escritura:</p>
+              <blockquote>“Al que ama, el Señor disciplina”<cite>Hebreos 12:6</cite></blockquote>
+            </div>
+          </li>
+          <li style="--i: 5">
+            <h3>Liderazgo bíblico de ancianos</h3>
+            <div>
+              <p class="capa-idea">Cristo cuida a Su iglesia por medio de pastores bíblicamente calificados.</p>
+              <p>El Nuevo Testamento enseña que la dirección de la iglesia no recae en una sola persona, sino en un grupo de hombres llamados y capacitados, quienes son identificados como ancianos. Este modelo provee liderazgo piadoso, reparte la carga ministerial y asegura el cuidado en la enseñanza, la disciplina y la vida espiritual del rebaño.</p>
+              <p>Así, la iglesia es protegida de abusos de autoridad y se fomenta la rendición de cuentas y la guía colectiva bajo el Espíritu Santo. Como dice la Escritura:</p>
+              <blockquote>“…establecieses ancianos en cada ciudad, así como yo te mandé”<cite>Tito 1:5</cite></blockquote>
+            </div>
+          </li>
+        </ol>
       </section>
-      <section class="visit-cta">
-        <div><p class="kicker">Conócenos</p><h2>La mejor forma de conocernos es acompañarnos un domingo.</h2><p>Te recibiremos con claridad sobre lo que creemos, cómo adoramos y cómo puedes dar tus próximos pasos.</p></div>
-        <a class="btn btn-primary" href="../visitanos/">Planifica tu visita</a>
+
+      <section class="bloque cierre">
+        <svg viewBox="0 0 179.1 170" aria-hidden="true"><g transform="translate(-8796.7237 -7673.2608)"><path d="m 8892.6456,7673.3592 c 0.052,-1.6414 -0.819,17.2772 -1.1131,53.4076 -0.3393,41.6675 -0.3687,46.8502 6.2028,60.7787 0.4201,-0.067 0.8364,-0.1365 1.2469,-0.2072 1.5427,-0.2657 2.6396,-0.4198 3.6592,-0.3902 1.0796,0.032 2.0762,0.3515 2.8836,0.94 1.3315,0.9702 2.1464,2.7386 1.7177,4.5439 -0.3269,1.3774 -1.2514,2.4511 -2.4159,3.0045 -0.7867,0.3737 -1.6247,0.5247 -2.4851,0.5369 4.0622,6.526 9.214,12.923 15.429,19.1477 6.245,6.2546 9.7825,9.0697 12.8339,10.2123 0.9222,0.3452 3.0151,0.5476 4.6503,0.4526 2.4118,-0.142 3.2774,-0.4824 4.5842,-1.803 1.9213,-1.9411 2.3957,-4.0485 1.4919,-6.6259 -0.9806,-2.7965 -2.6812,-4.4592 -13.3464,-13.0483 -17.8873,-14.4064 -24.4875,-22.4611 -28.0443,-34.2238 -0.6995,-2.3138 -4.3407,-17.9595 -6.5355,-79.6762 -0.3224,-9.0698 -0.7942,-15.9647 -0.7592,-17.0496 z m -14.1764,0.1312 c -0.7557,21.108 -1.0025,37.6733 -1.5363,48.9309 -0.665,24.7585 -3.6126,44.7707 -8.2553,54.6333 -4.7829,10.1612 -11.7069,17.4037 -29.3408,30.6912 -6.7761,5.1061 -8.7933,7.7613 -8.7933,11.5755 0,2.9569 1.1296,4.6551 3.9129,5.8839 v 0 c 5.5136,2.4337 11.8126,-1.2865 22.4947,-13.2855 4.978,-5.5917 9.0323,-10.8427 12.2773,-15.9623 -0.3662,0.012 -0.6787,0 -1.0118,-0.037 -1.3944,-0.1453 -2.8989,-0.8048 -3.7243,-2.2965 -0.7425,-1.342 -0.76,-2.9873 0,-4.3362 0,0 0.01,-0.01 0.011,-0.014 0.6106,-1.0704 1.5899,-1.7279 2.5973,-2.0645 0.6926,-0.2311 1.4571,-0.3099 2.3171,-0.2563 0.8372,0.052 1.8165,0.202 3.2748,0.4501 0.4043,0.069 0.7941,0.1338 1.1725,0.1958 2.5695,-5.4181 4.2754,-10.8176 5.2591,-16.4589 1.4117,-8.0955 2.9401,-20.5671 0.909,-57.5102 -0.7179,-13.3846 -0.6543,-26.8563 -1.5648,-40.1397 z m -14.7365,35.9472 -0.801,9.5033 c -1.4515,17.2225 -3.8746,29.39 -7.2507,36.4096 -2.538,5.2767 -7.7637,11.7439 -12.159,15.0482 -7.0637,5.3105 -17.9218,10.9753 -36.8634,19.2319 -7.363,3.2096 -9.9342,5.8905 -9.9342,10.3586 0,2.1784 2.1705,5.109 4.0705,5.4952 v 0 c 2.5808,0.5236 5.8754,-0.381 10.7404,-2.9491 26.9192,-14.2093 43.1884,-28.326 48.4518,-42.0419 2.8523,-7.434 3.3393,-11.8256 3.5471,-32.0497 z m 43.0888,0.5751 c -0.3992,0.2464 -0.1955,8.7757 0.599,25.1391 1.0119,20.8304 4.0897,29.385 14.4218,40.0792 3.1801,3.2914 8.0874,7.7204 10.9053,9.8418 6.9973,5.2675 19.2631,12.9361 27.559,17.2304 4.6955,2.4304 7.5167,3.5621 8.8811,3.5621 6.108,0 8.6145,-5.8475 4.6613,-10.8732 -1.7828,-2.2663 -4.3943,-3.7125 -16.2104,-8.9783 -24.0641,-10.7234 -34.1118,-17.7566 -40.2518,-28.175 -4.4777,-7.5976 -8.1958,-23.1095 -9.5493,-39.8374 -0.3649,-4.5136 -0.8236,-8.1093 -1.016,-7.9887 z" /><path class="cierre-cruz" d="m 8886.2178,7767.4427 c -0.4089,-0.1003 -0.8471,-0.099 -1.2723,0.026 -3.178,1.2589 -2.2423,5.5587 -1.8951,8.1829 0.7258,5.6982 1.2507,11.5642 1.367,14.9559 -0.1034,-0.027 -0.1847,-0.039 -0.2945,-0.056 -0.2259,-0.035 -0.5346,-0.073 -0.9064,-0.1094 -4.0371,-0.3947 -6.6453,-0.7425 -10.7653,-1.4433 -1.4489,-0.2466 -2.3955,-0.387 -3.1251,-0.4322 -0.7296,-0.046 -1.2793,0.018 -1.7707,0.1827 -0.7385,0.2468 -1.3713,0.6976 -1.7497,1.3609 -0.457,0.8113 -0.4492,1.8656 0.011,2.6927 0.512,0.9252 1.4875,1.3964 2.5572,1.5079 0.9052,0.093 1.4926,0.035 4.3132,-0.4455 3.3833,-0.5769 6.6518,-1.0067 9.8716,-1.3007 0.4606,-0.042 0.8929,-0.087 1.2239,-0.1248 0.1655,-0.019 0.3042,-0.037 0.4144,-0.051 0.055,-0.011 0.1023,-0.015 0.1472,-0.023 0.015,0 0.059,-0.017 0.071,-0.018 0.011,2.1202 -0.1151,7.6976 -0.4038,16.0383 -0.1076,3.1096 -0.3432,8.4173 -0.4626,10.4613 -0.034,0.599 -0.1101,1.9093 -0.1662,2.9133 -0.1369,2.4162 -0.4652,7.2509 -0.6266,9.2319 -0.072,0.8877 -0.2052,2.5283 -0.2966,3.6461 -0.2726,3.3418 -0.2339,4.8201 0.2924,6.145 1.3198,3.3237 5.256,3.1484 6.0848,-1.1065 0.1914,-0.984 0.1859,-2.3846 0.046,-4.0915 -0.872,-10.6661 -1.0854,-14.3915 -1.5582,-27.4107 -0.074,-2.0436 -0.1918,-5.2791 -0.263,-7.1895 v 0 c -0.071,-1.9072 -0.1591,-4.416 -0.1955,-5.5681 -0.038,-1.1588 -0.082,-2.4366 -0.1012,-2.871 0,-0.026 0.012,-0.1667 0.011,-0.196 0,8e-4 0.011,0 0.013,0 0.3753,0.099 0.7479,0.1146 1.5625,0.1848 0.7385,0.064 1.7412,0.1629 2.1935,0.2161 4.0175,0.4712 5.836,0.7267 8.6623,1.2227 0.9046,0.1589 1.8581,0.3102 2.2796,0.3498 1.0476,0.098 1.9613,0 2.7255,-0.3587 0.7641,-0.3632 1.3583,-1.0637 1.5626,-1.9243 0.2572,-1.083 -0.2335,-2.1898 -1.1041,-2.8241 -0.5462,-0.3975 -1.2278,-0.6304 -2.061,-0.6549 -0.8338,-0.024 -1.8574,0.1083 -3.3732,0.3698 -3.9659,0.6833 -8.6941,1.3107 -11.9115,1.5813 -0.1819,0.015 -0.3041,0.031 -0.4542,0.063 0.044,-1.2519 0.07,-2.4147 0.2439,-4.5058 0.2493,-3.0038 0.602,-6.4773 0.9675,-9.3366 0.056,-0.4417 0.1785,-1.3899 0.2691,-2.1047 v 0 c 0.2101,-1.65 0.3037,-3.2053 0.1598,-4.1783 v 0 c -0.1463,-0.9952 -0.5529,-1.8495 -1.186,-2.4211 -0.3166,-0.2857 -0.6972,-0.4893 -1.1062,-0.5901 z" /></g></svg>
+        <h2 data-revela>Conócenos un domingo</h2>
+        <p class="entrada" data-revela>Te recibiremos con claridad sobre lo que creemos, cómo adoramos y cómo puedes dar tus próximos pasos.</p>
+        <div class="actions" data-revela><a class="btn" href="../visitanos/">Planifica tu visita</a><a class="btn btn-linea" href="../recursos/declaracion-doctrinal/">Leer la declaración doctrinal</a></div>
       </section>
     </main>
-    <footer class="site-footer"><img src="../assets/logos/marfil_texto.png" alt="Sendas de Gracia, Iglesia Bíblica" class="footer-brand" width="170" height="168" /><nav><a href="../">Inicio</a><a href="../predicaciones/">Predicaciones</a><a href="../visitanos/">Visítanos</a></nav><p class="footer-note">Cl. 30 Sur #43a - 62, Envigado · +57 350 2152394</p></footer>
-    <script src="../assets/site.js" defer></script>
+
+    <footer class="site-footer">
+      <a class="brand" href="../">
+        <img src="../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav aria-label="Enlaces del pie">
+        <a href="../nosotros/">Nosotros</a>
+        <a href="../predicaciones/">Predicaciones</a>
+        <a href="../ministerios/">Ministerios</a>
+        <a href="../recursos/">Recursos</a>
+        <a href="../visitanos/">Visítanos</a>
+      </nav>
+      <address>
+        <span>Domingos, 10:30&nbsp;a.&nbsp;m.</span>
+        <span>Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia</span>
+        <a href="https://wa.me/573502152394?text=Hola%2C%20estoy%20interesado%20en%20asistir%20a%20una%20reuni%C3%B3n%20de%20Sendas%20de%20Gracia.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noreferrer">WhatsApp +57 350 215 2394</a>
+        <a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Canal de YouTube</a>
+      </address>
+    </footer>
+
+    <script src="../assets/site.js?v=senda-6" defer></script>
   </body>
 </html>

@@ -3,61 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Declaración doctrinal resumida de Sendas de Gracia." />
     <title>Declaración doctrinal · Sendas de Gracia</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="../../assets/logos/verde.png" type="image/png" />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../../styles.css?v=20260611-whatsapp" />
+    <meta name="description" content="Lo que creemos y enseñamos en Sendas de Gracia, con citas bíblicas representativas." />
+    <meta property="og:title" content="Declaración doctrinal · Sendas de Gracia" />
+    <meta property="og:description" content="Lo que creemos y enseñamos en Sendas de Gracia, con citas bíblicas representativas." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta name="theme-color" content="#10251b" />
+    <link rel="icon" href="../../assets/icons/logo-verde.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../../styles.css?v=senda-6" />
   </head>
   <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
     <header class="site-header">
-      <a class="brand" href="../../" aria-label="Sendas de Gracia"><img src="../../assets/logos/verde.png" alt="" class="brand-logo" width="54" height="54" /><span class="brand-lockup"><span class="brand-subtitle">Iglesia Bíblica</span><span class="brand-title"><span>Sendas</span><span class="brand-title-small">de</span><span>Gracia</span></span></span></a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">☰</button>
-      <nav class="site-nav" aria-label="Navegación principal"><div class="nav-dropdown nav-dropdown-link"><a class="nav-dropdown-toggle" href="../../nosotros/">Nosotros</a><div class="nav-dropdown-menu"><a href="../../nosotros/#distintivos">Distintivos</a><a href="./" aria-current="page">Declaración doctrinal</a></div></div><a href="../../predicaciones/">Predicaciones</a><a href="../../ministerios/">Ministerios</a><div class="nav-dropdown"><button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Recursos</button><div class="nav-dropdown-menu"><a href="../blog/">Blog</a></div></div><a href="../../visitanos/">Visítanos</a></nav>
-      <a class="header-cta" href="../../visitanos/">Planifica tu visita</a>
+      <a class="brand" href="../../">
+        <img src="../../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <div class="nav-grupo">
+          <a href="../../nosotros/">Nosotros</a>
+          <div>
+            <a href="../../nosotros/#distintivos">Distintivos</a>
+            <a href="../../recursos/declaracion-doctrinal/" aria-current="page">Declaración doctrinal</a>
+          </div>
+        </div>
+        <a href="../../predicaciones/">Predicaciones</a>
+        <a href="../../ministerios/">Ministerios</a>
+        <a href="../../recursos/">Recursos</a>
+        <a href="../../visitanos/">Visítanos</a>
+      </nav>
+      <a class="btn" href="../../visitanos/">Planifica tu visita</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
     </header>
-    <main>
-      <section class="page-hero compact">
-        <p class="kicker">Declaración doctrinal</p>
-        <h1>Lo que creemos y enseñamos como iglesia.</h1>
-        <p>Estas afirmaciones resumen nuestra doctrina, manteniendo los principios fundamentales y citas bíblicas representativas.</p>
+
+    <main id="contenido">
+      <section class="cabecera sobre-verde">
+        <figure class="cabecera-foto aura"><img src="../../assets/images/web/biblia-640.webp" srcset="../../assets/images/web/biblia-640.webp 640w, ../../assets/images/web/biblia-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 60vw" alt="Una persona sostiene su Biblia abierta durante la reunión" width="1000" height="1778" fetchpriority="high" /></figure>
+        <svg class="cabecera-filo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="filo-ancho"><path d="M42 0C41 40 36 66 0 100" /><path d="M39 0C38 38 32 63 -5 96" /></g><g class="filo-movil"><path d="M0 100C30 80 70 72 100 70" /><path d="M0 104C30 84 70 76 100 74" /></g></svg>
+        <h1>Lo que creemos y enseñamos como iglesia</h1>
+        <p class="entrada">Estas afirmaciones resumen nuestra doctrina, manteniendo los principios fundamentales y citas bíblicas representativas.</p>
       </section>
-      <section class="section doctrine-overview">
-        <figure class="media-panel portrait">
-          <img src="../../assets/images/biblia1.jpeg" alt="Una integrante de la iglesia lee la Biblia durante la reunión" width="1080" height="1920" loading="lazy" />
-        </figure>
-        <div class="doctrine-summary">
-          <p class="kicker">Lectura progresiva</p>
-          <h2>Una lectura ordenada y completa.</h2>
-          <p>La doctrina merece lectura cuidadosa. Recorre cada convicción y observa cómo todas se mantienen unidas alrededor de una misma verdad.</p>
+
+      <section class="bloque doctrina">
+        <nav class="doctrina-indice" aria-label="Puntos de la declaración">
+          <a href="#escrituras">Las Sagradas Escrituras</a>
+          <a href="#dios">Dios</a>
+          <a href="#padre">Dios el Padre</a>
+          <a href="#hijo">Dios el Hijo</a>
+          <a href="#espiritu-santo">Dios el Espíritu Santo</a>
+          <a href="#hombre">El hombre</a>
+          <a href="#salvacion">La salvación</a>
+          <a href="#seguridad">Seguridad del creyente</a>
+          <a href="#iglesia">La iglesia</a>
+          <a href="#angeles">Ángeles</a>
+          <a href="#ultimas-cosas">Las últimas cosas</a>
+        </nav>
+        <div>
+          <article id="escrituras"><h2>Las Sagradas Escrituras</h2><p>Creemos que la Biblia, compuesta por 66 libros inspirados por el Espíritu Santo, es la Palabra de Dios, inerrante e infalible, única autoridad de fe y práctica.</p><p class="citas">2 Timoteo 3:16; 2 Pedro 1:20‑21; Hebreos 4:12</p></article>
+          <article id="dios"><h2>Dios</h2><p>Creemos en un solo Dios verdadero, eterno y perfecto en todos sus atributos, existente en tres Personas: Padre, Hijo y Espíritu Santo, dignos de igual gloria y adoración.</p><p class="citas">Deuteronomio 6:4; Mateo 28:19; 2 Corintios 13:14</p></article>
+          <article id="padre"><h2>Dios el Padre</h2><p>Creemos que Dios Padre es el Creador y Sustentador soberano de todas las cosas. Él es Padre de todos en cuanto Creador, pero de manera especial de los creyentes en Cristo, a quienes adopta como hijos.</p><p class="citas">Génesis 1:1; Efesios 1:4‑6; Juan 1:12</p></article>
+          <article id="hijo"><h2>Dios el Hijo</h2><p>Creemos que Jesucristo es el Hijo eterno de Dios, verdadero Dios y verdadero hombre, concebido por el Espíritu Santo y nacido de una virgen. Su muerte en la cruz fue vicaria y redentora; resucitó corporalmente y ascendió al cielo, donde intercede por los suyos. Él volverá en gloria para reinar.</p><p class="citas">Juan 1:1,14; 1 Corintios 15:3‑4; Filipenses 2:5‑11</p></article>
+          <article id="espiritu-santo"><h2>Dios el Espíritu Santo</h2><p>Creemos que el Espíritu Santo es Dios, quien convence de pecado, regenera, mora y santifica al creyente. Él otorga dones para la edificación de la iglesia y glorifica a Cristo en todo.</p><p class="citas">Juan 16:8‑14; 1 Corintios 12:4‑7; Efesios 1:13‑14</p></article>
+          <article id="hombre"><h2>El hombre</h2><p>Creemos que el hombre fue creado a imagen de Dios, pero cayó en pecado y quedó bajo condenación. Todos son pecadores por naturaleza y por elección, totalmente incapaces de salvarse sin la gracia de Dios.</p><p class="citas">Génesis 1:27; Romanos 3:23; Efesios 2:1‑3</p></article>
+          <article id="salvacion"><h2>La salvación</h2><p>Creemos que la salvación es por gracia mediante la fe en Jesucristo, no por obras humanas. Incluye elección, regeneración, justificación, santificación y glorificación, todo por la obra de Dios.</p><p class="citas">Efesios 2:8‑9; Romanos 8:29‑30; Tito 3:5</p></article>
+          <article id="seguridad"><h2>Seguridad del creyente</h2><p>Creemos que los redimidos son guardados por el poder de Dios y están seguros para siempre en Cristo. Esta certeza no autoriza al pecado, sino a una vida de santidad.</p><p class="citas">Juan 10:27‑29; Romanos 8:38‑39</p></article>
+          <article id="iglesia"><h2>La iglesia</h2><p>Creemos que la iglesia es el Cuerpo de Cristo, compuesta por todos los creyentes nacidos de nuevo. Su misión es glorificar a Dios mediante la adoración, enseñanza, comunión, ordenanzas y proclamación del evangelio.</p><p class="citas">Hechos 2:42; Efesios 4:11‑16; Mateo 28:19‑20</p></article>
+          <article id="angeles"><h2>Ángeles</h2><p>Creemos que los ángeles son seres creados para servir a Dios. Satanás y los ángeles caídos son enemigos de Dios, pero su destino final es el lago de fuego.</p><p class="citas">Hebreos 1:14; Apocalipsis 20:10</p></article>
+          <article id="ultimas-cosas"><h2>Las últimas cosas</h2><p>Creemos en la esperanza bienaventurada del regreso de Cristo por Su iglesia, la resurrección de los muertos, el juicio final, el establecimiento del reino milenial y el estado eterno: vida con Dios para los salvos y condenación eterna para los incrédulos.</p><p class="citas">1 Tesalonicenses 4:16‑17; Apocalipsis 20‑22</p></article>
         </div>
       </section>
-      <section class="section">
-        <div class="doctrine-list doctrine-carousel" data-doctrine-carousel aria-label="Declaración doctrinal resumida">
-          <div class="doctrine-track" data-doctrine-track tabindex="0">
-            <article class="doctrine-card"><span class="card-number">01</span><h2>Las Sagradas Escrituras</h2><p>Creemos que la Biblia, compuesta por 66 libros inspirados por el Espíritu Santo, es la Palabra de Dios, inerrante e infalible, única autoridad de fe y práctica. (2 Timoteo 3:16; 2 Pedro 1:20-21; Hebreos 4:12).</p></article>
-            <article class="doctrine-card"><span class="card-number">02</span><h2>Dios</h2><p>Creemos en un solo Dios verdadero, eterno y perfecto en todos sus atributos, existente en tres Personas: Padre, Hijo y Espíritu Santo, dignos de igual gloria y adoración. (Deuteronomio 6:4; Mateo 28:19; 2 Corintios 13:14).</p></article>
-            <article class="doctrine-card"><span class="card-number">03</span><h2>Dios el Padre</h2><p>Creemos que Dios Padre es el Creador y Sustentador soberano de todas las cosas. Él es Padre de todos en cuanto Creador, pero de manera especial de los creyentes en Cristo, a quienes adopta como hijos. (Génesis 1:1; Efesios 1:4-6; Juan 1:12).</p></article>
-            <article class="doctrine-card"><span class="card-number">04</span><h2>Dios el Hijo</h2><p>Creemos que Jesucristo es el Hijo eterno de Dios, verdadero Dios y verdadero hombre, concebido por el Espíritu Santo y nacido de una virgen. Su muerte en la cruz fue vicaria y redentora; resucitó corporalmente y ascendió al cielo, donde intercede por los suyos. Él volverá en gloria para reinar. (Juan 1:1,14; 1 Corintios 15:3-4; Filipenses 2:5-11).</p></article>
-            <article class="doctrine-card"><span class="card-number">05</span><h2>Dios el Espíritu Santo</h2><p>Creemos que el Espíritu Santo es Dios, quien convence de pecado, regenera, mora y santifica al creyente. Él otorga dones para la edificación de la iglesia y glorifica a Cristo en todo. (Juan 16:8-14; 1 Corintios 12:4-7; Efesios 1:13-14).</p></article>
-            <article class="doctrine-card"><span class="card-number">06</span><h2>El hombre</h2><p>Creemos que el hombre fue creado a imagen de Dios, pero cayó en pecado y quedó bajo condenación. Todos son pecadores por naturaleza y por elección, totalmente incapaces de salvarse sin la gracia de Dios. (Génesis 1:27; Romanos 3:23; Efesios 2:1-3).</p></article>
-            <article class="doctrine-card"><span class="card-number">07</span><h2>La salvación</h2><p>Creemos que la salvación es por gracia mediante la fe en Jesucristo, no por obras humanas. Incluye elección, regeneración, justificación, santificación y glorificación, todo por la obra de Dios. (Efesios 2:8-9; Romanos 8:29-30; Tito 3:5).</p></article>
-            <article class="doctrine-card"><span class="card-number">08</span><h2>Seguridad del creyente</h2><p>Creemos que los redimidos son guardados por el poder de Dios y están seguros para siempre en Cristo. Esta certeza no autoriza al pecado, sino a una vida de santidad. (Juan 10:27-29; Romanos 8:38-39).</p></article>
-            <article class="doctrine-card"><span class="card-number">09</span><h2>La iglesia</h2><p>Creemos que la iglesia es el Cuerpo de Cristo, compuesta por todos los creyentes nacidos de nuevo. Su misión es glorificar a Dios mediante la adoración, enseñanza, comunión, ordenanzas y proclamación del evangelio. (Hechos 2:42; Efesios 4:11-16; Mateo 28:19-20).</p></article>
-            <article class="doctrine-card"><span class="card-number">10</span><h2>Ángeles</h2><p>Creemos que los ángeles son seres creados para servir a Dios. Satanás y los ángeles caídos son enemigos de Dios, pero su destino final es el lago de fuego. (Hebreos 1:14; Apocalipsis 20:10).</p></article>
-            <article class="doctrine-card"><span class="card-number">11</span><h2>Las últimas cosas</h2><p>Creemos en la esperanza bienaventurada del regreso de Cristo por Su iglesia, la resurrección de los muertos, el juicio final, el establecimiento del reino milenial y el estado eterno: vida con Dios para los salvos y condenación eterna para los incrédulos. (1 Tesalonicenses 4:16-17; Apocalipsis 20-22).</p></article>
-          </div>
-          <div class="doctrine-controls" hidden>
-            <button class="carousel-button" type="button" data-doctrine-prev aria-label="Declaración anterior">‹</button>
-            <p class="doctrine-progress" aria-live="polite"><span data-doctrine-current>01</span> / <span data-doctrine-total>11</span></p>
-            <button class="carousel-button" type="button" data-doctrine-next aria-label="Declaración siguiente">›</button>
-          </div>
-        </div>
+
+      <section class="bloque cierre">
+        <svg viewBox="0 0 179.1 170" aria-hidden="true"><g transform="translate(-8796.7237 -7673.2608)"><path d="m 8892.6456,7673.3592 c 0.052,-1.6414 -0.819,17.2772 -1.1131,53.4076 -0.3393,41.6675 -0.3687,46.8502 6.2028,60.7787 0.4201,-0.067 0.8364,-0.1365 1.2469,-0.2072 1.5427,-0.2657 2.6396,-0.4198 3.6592,-0.3902 1.0796,0.032 2.0762,0.3515 2.8836,0.94 1.3315,0.9702 2.1464,2.7386 1.7177,4.5439 -0.3269,1.3774 -1.2514,2.4511 -2.4159,3.0045 -0.7867,0.3737 -1.6247,0.5247 -2.4851,0.5369 4.0622,6.526 9.214,12.923 15.429,19.1477 6.245,6.2546 9.7825,9.0697 12.8339,10.2123 0.9222,0.3452 3.0151,0.5476 4.6503,0.4526 2.4118,-0.142 3.2774,-0.4824 4.5842,-1.803 1.9213,-1.9411 2.3957,-4.0485 1.4919,-6.6259 -0.9806,-2.7965 -2.6812,-4.4592 -13.3464,-13.0483 -17.8873,-14.4064 -24.4875,-22.4611 -28.0443,-34.2238 -0.6995,-2.3138 -4.3407,-17.9595 -6.5355,-79.6762 -0.3224,-9.0698 -0.7942,-15.9647 -0.7592,-17.0496 z m -14.1764,0.1312 c -0.7557,21.108 -1.0025,37.6733 -1.5363,48.9309 -0.665,24.7585 -3.6126,44.7707 -8.2553,54.6333 -4.7829,10.1612 -11.7069,17.4037 -29.3408,30.6912 -6.7761,5.1061 -8.7933,7.7613 -8.7933,11.5755 0,2.9569 1.1296,4.6551 3.9129,5.8839 v 0 c 5.5136,2.4337 11.8126,-1.2865 22.4947,-13.2855 4.978,-5.5917 9.0323,-10.8427 12.2773,-15.9623 -0.3662,0.012 -0.6787,0 -1.0118,-0.037 -1.3944,-0.1453 -2.8989,-0.8048 -3.7243,-2.2965 -0.7425,-1.342 -0.76,-2.9873 0,-4.3362 0,0 0.01,-0.01 0.011,-0.014 0.6106,-1.0704 1.5899,-1.7279 2.5973,-2.0645 0.6926,-0.2311 1.4571,-0.3099 2.3171,-0.2563 0.8372,0.052 1.8165,0.202 3.2748,0.4501 0.4043,0.069 0.7941,0.1338 1.1725,0.1958 2.5695,-5.4181 4.2754,-10.8176 5.2591,-16.4589 1.4117,-8.0955 2.9401,-20.5671 0.909,-57.5102 -0.7179,-13.3846 -0.6543,-26.8563 -1.5648,-40.1397 z m -14.7365,35.9472 -0.801,9.5033 c -1.4515,17.2225 -3.8746,29.39 -7.2507,36.4096 -2.538,5.2767 -7.7637,11.7439 -12.159,15.0482 -7.0637,5.3105 -17.9218,10.9753 -36.8634,19.2319 -7.363,3.2096 -9.9342,5.8905 -9.9342,10.3586 0,2.1784 2.1705,5.109 4.0705,5.4952 v 0 c 2.5808,0.5236 5.8754,-0.381 10.7404,-2.9491 26.9192,-14.2093 43.1884,-28.326 48.4518,-42.0419 2.8523,-7.434 3.3393,-11.8256 3.5471,-32.0497 z m 43.0888,0.5751 c -0.3992,0.2464 -0.1955,8.7757 0.599,25.1391 1.0119,20.8304 4.0897,29.385 14.4218,40.0792 3.1801,3.2914 8.0874,7.7204 10.9053,9.8418 6.9973,5.2675 19.2631,12.9361 27.559,17.2304 4.6955,2.4304 7.5167,3.5621 8.8811,3.5621 6.108,0 8.6145,-5.8475 4.6613,-10.8732 -1.7828,-2.2663 -4.3943,-3.7125 -16.2104,-8.9783 -24.0641,-10.7234 -34.1118,-17.7566 -40.2518,-28.175 -4.4777,-7.5976 -8.1958,-23.1095 -9.5493,-39.8374 -0.3649,-4.5136 -0.8236,-8.1093 -1.016,-7.9887 z" /><path class="cierre-cruz" d="m 8886.2178,7767.4427 c -0.4089,-0.1003 -0.8471,-0.099 -1.2723,0.026 -3.178,1.2589 -2.2423,5.5587 -1.8951,8.1829 0.7258,5.6982 1.2507,11.5642 1.367,14.9559 -0.1034,-0.027 -0.1847,-0.039 -0.2945,-0.056 -0.2259,-0.035 -0.5346,-0.073 -0.9064,-0.1094 -4.0371,-0.3947 -6.6453,-0.7425 -10.7653,-1.4433 -1.4489,-0.2466 -2.3955,-0.387 -3.1251,-0.4322 -0.7296,-0.046 -1.2793,0.018 -1.7707,0.1827 -0.7385,0.2468 -1.3713,0.6976 -1.7497,1.3609 -0.457,0.8113 -0.4492,1.8656 0.011,2.6927 0.512,0.9252 1.4875,1.3964 2.5572,1.5079 0.9052,0.093 1.4926,0.035 4.3132,-0.4455 3.3833,-0.5769 6.6518,-1.0067 9.8716,-1.3007 0.4606,-0.042 0.8929,-0.087 1.2239,-0.1248 0.1655,-0.019 0.3042,-0.037 0.4144,-0.051 0.055,-0.011 0.1023,-0.015 0.1472,-0.023 0.015,0 0.059,-0.017 0.071,-0.018 0.011,2.1202 -0.1151,7.6976 -0.4038,16.0383 -0.1076,3.1096 -0.3432,8.4173 -0.4626,10.4613 -0.034,0.599 -0.1101,1.9093 -0.1662,2.9133 -0.1369,2.4162 -0.4652,7.2509 -0.6266,9.2319 -0.072,0.8877 -0.2052,2.5283 -0.2966,3.6461 -0.2726,3.3418 -0.2339,4.8201 0.2924,6.145 1.3198,3.3237 5.256,3.1484 6.0848,-1.1065 0.1914,-0.984 0.1859,-2.3846 0.046,-4.0915 -0.872,-10.6661 -1.0854,-14.3915 -1.5582,-27.4107 -0.074,-2.0436 -0.1918,-5.2791 -0.263,-7.1895 v 0 c -0.071,-1.9072 -0.1591,-4.416 -0.1955,-5.5681 -0.038,-1.1588 -0.082,-2.4366 -0.1012,-2.871 0,-0.026 0.012,-0.1667 0.011,-0.196 0,8e-4 0.011,0 0.013,0 0.3753,0.099 0.7479,0.1146 1.5625,0.1848 0.7385,0.064 1.7412,0.1629 2.1935,0.2161 4.0175,0.4712 5.836,0.7267 8.6623,1.2227 0.9046,0.1589 1.8581,0.3102 2.2796,0.3498 1.0476,0.098 1.9613,0 2.7255,-0.3587 0.7641,-0.3632 1.3583,-1.0637 1.5626,-1.9243 0.2572,-1.083 -0.2335,-2.1898 -1.1041,-2.8241 -0.5462,-0.3975 -1.2278,-0.6304 -2.061,-0.6549 -0.8338,-0.024 -1.8574,0.1083 -3.3732,0.3698 -3.9659,0.6833 -8.6941,1.3107 -11.9115,1.5813 -0.1819,0.015 -0.3041,0.031 -0.4542,0.063 0.044,-1.2519 0.07,-2.4147 0.2439,-4.5058 0.2493,-3.0038 0.602,-6.4773 0.9675,-9.3366 0.056,-0.4417 0.1785,-1.3899 0.2691,-2.1047 v 0 c 0.2101,-1.65 0.3037,-3.2053 0.1598,-4.1783 v 0 c -0.1463,-0.9952 -0.5529,-1.8495 -1.186,-2.4211 -0.3166,-0.2857 -0.6972,-0.4893 -1.1062,-0.5901 z" /></g></svg>
+        <h2 data-revela>Conversemos sobre lo que creemos</h2>
+        <p class="entrada" data-revela>Si tienes preguntas sobre nuestra doctrina, acompáñanos un domingo o escríbenos.</p>
+        <div class="actions" data-revela><a class="btn" href="../../visitanos/">Planifica tu visita</a><a class="btn btn-linea" href="../../nosotros/#distintivos">Ver los distintivos</a></div>
       </section>
     </main>
-    <footer class="site-footer"><img src="../../assets/logos/marfil_texto.png" alt="Sendas de Gracia, Iglesia Bíblica" class="footer-brand" width="170" height="168" /><nav><a href="../../">Inicio</a><a href="../../predicaciones/">Predicaciones</a><a href="../../visitanos/">Visítanos</a></nav><p class="footer-note">Declaración doctrinal resumida.</p></footer>
-    <script src="../../assets/site.js?v=20260611-motion2" defer></script>
+
+    <footer class="site-footer">
+      <a class="brand" href="../../">
+        <img src="../../assets/icons/logo_marfil_dorado.svg" alt="" width="54" height="51" />
+        <span class="brand-lockup"><small>Iglesia Bíblica</small><span>Sendas <i>de</i> Gracia</span></span>
+      </a>
+      <nav aria-label="Enlaces del pie">
+        <a href="../../nosotros/">Nosotros</a>
+        <a href="../../predicaciones/">Predicaciones</a>
+        <a href="../../ministerios/">Ministerios</a>
+        <a href="../../recursos/">Recursos</a>
+        <a href="../../visitanos/">Visítanos</a>
+      </nav>
+      <address>
+        <span>Domingos, 10:30&nbsp;a.&nbsp;m.</span>
+        <span>Cl. 30 Sur #43a - 62, Zona 2, Envigado, Antioquia</span>
+        <a href="https://wa.me/573502152394?text=Hola%2C%20estoy%20interesado%20en%20asistir%20a%20una%20reuni%C3%B3n%20de%20Sendas%20de%20Gracia.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noreferrer">WhatsApp +57 350 215 2394</a>
+        <a href="https://www.youtube.com/@sendasdegracia-ib" target="_blank" rel="noreferrer">Canal de YouTube</a>
+      </address>
+    </footer>
+
+    <script src="../../assets/site.js?v=senda-6" defer></script>
   </body>
 </html>
