@@ -792,9 +792,11 @@ h2 {
 }
 
 .nombres {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
   margin-top: 34px;
   color: var(--forest);
-  font: 500 clamp(30px, 3.6vw, 56px) / 1.16 var(--serif);
+  font: 500 clamp(min(30px, 8.4vw), 3.6vw, 56px) / 1.16 var(--serif);
 }
 
 .nombres span {
