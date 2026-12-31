@@ -207,95 +207,89 @@
   document.fonts?.ready.then(medir);
 }
 
-/* ---------- Video del logo: el final corre solo, en silencio y una vez; el completo, con sonido, solo si lo piden ---------- */
+/* ---------- Video del logo: el final se repite en silencio; al activar el sonido corre el video completo ---------- */
 
-const VERSION_VIDEO = 8;
+const VERSION_VIDEO = 9;
 const sello = document.querySelector(".sello");
 if (sello) {
   const video = sello.querySelector("video");
   const pausa = sello.querySelector("[data-pausa]");
   const sonido = sello.querySelector("[data-sonido]");
   const forma = window.matchMedia("(max-width: 820px)").matches ? "alto" : "ancho";
-  const archivo = (nombre) => new URL(`video/logo-${nombre}?v=${VERSION_VIDEO}`, raizAssets).href;
   const solo = !sinMovimiento && !navigator.connection?.saveData;
-  let conSonido = false;
-  let pausadoAlSalir = false;
+  let completo = false;
+  let detenido = !solo; // La persona lo pausó, o prefiere que nada se mueva solo.
 
+  const cargar = (nombre) => {
+    sello.classList.remove("listo");
+    video.preload = "auto";
+    video.src = new URL(`video/logo-${nombre}-${forma}.mp4?v=${VERSION_VIDEO}`, raizAssets).href;
+  };
+  const rotular = () => {
+    const corre = !video.paused;
+    const suena = completo && !video.muted;
+    sello.classList.toggle("corre", corre);
+    sello.classList.toggle("suena", suena);
+    pausa.setAttribute("aria-label", corre ? "Pausar video" : "Reproducir video");
+    sonido.setAttribute("aria-label", suena ? "Silenciar" : "Activar sonido");
+  };
   // Si el video no se puede reproducir, queda la imagen del logo que está debajo.
   const mostrarImagen = () => {
-    video.hidden = true;
+    detenido = true;
+    sello.classList.remove("listo");
     rotular();
   };
-  const reproducir = () => video.play().catch((error) => error.name !== "AbortError" && mostrarImagen());
-  const rotular = () => {
-    pausa.hidden = video.hidden || video.ended;
-    pausa.textContent = video.paused ? "Continuar" : "Pausar";
-    sonido.textContent = !conSonido || video.ended ? "Ver con sonido" : video.muted ? "Activar sonido" : "Silenciar";
+  const reproducir = () => {
+    if (!video.src || video.error) cargar(completo ? "completo" : "tramo");
+    video.play().then(() => sello.classList.add("listo"), (error) => error.name !== "AbortError" && mostrarImagen()).then(rotular);
   };
-  ["play", "pause", "ended", "volumechange"].forEach((evento) => video.addEventListener(evento, rotular));
+  ["play", "pause", "volumechange"].forEach((evento) => video.addEventListener(evento, rotular));
   video.addEventListener("error", mostrarImagen);
 
   pausa.addEventListener("click", () => {
-    pausadoAlSalir = false;
-    if (video.paused) reproducir();
-    else video.pause();
+    detenido = !video.paused;
+    if (detenido) video.pause();
+    else reproducir();
   });
   sonido.addEventListener("click", () => {
-    if (conSonido && !video.ended) {
-      video.muted = !video.muted;
-      return;
+    video.muted = completo && !video.muted;
+    if (completo) {
+      if (video.muted || !video.paused) return;
+    } else {
+      completo = true;
+      cargar("completo");
     }
-    if (!conSonido) {
-      conSonido = true;
-      video.src = archivo(`completo-${forma}.mp4`);
-    }
-    video.hidden = false;
-    video.muted = false;
-    video.currentTime = 0;
+    detenido = false;
     reproducir();
   });
   sello.querySelector(".sello-controles").hidden = false;
 
-  // El tramo se descarga cuando la persona ya va llegando.
-  const cargarTramo = () => {
-    if (video.src) return;
-    video.poster = archivo(`inicio-${forma}.webp`);
-    video.preload = "auto";
-    video.src = archivo(`tramo-${forma}.mp4`);
-    video.hidden = false;
-  };
   if (solo) {
+    // Se descarga cuando la persona ya va llegando.
     const cerca = new IntersectionObserver(
       ([entrada]) => {
         if (!entrada.isIntersecting) return;
         cerca.disconnect();
-        cargarTramo();
+        if (!video.src) cargar("tramo");
       },
       { rootMargin: "120% 0px" },
     );
     cerca.observe(sello);
   }
 
-  let visto = false;
-  const alSalir = () => {
-    if (video.paused || video.ended) return;
-    pausadoAlSalir = true;
-    video.pause();
+  // Solo corre mientras se ve.
+  let aLaVista = false;
+  const acompasar = () => {
+    if (detenido) return;
+    if (aLaVista && !document.hidden) reproducir();
+    else video.pause();
   };
   new IntersectionObserver(
     ([entrada]) => {
-      const centrado = entrada.intersectionRatio >= 0.55;
-      if (entrada.intersectionRatio < 0.2) alSalir();
-      else if (centrado && solo && !visto && !conSonido) {
-        visto = true;
-        cargarTramo();
-        reproducir();
-      } else if (centrado && pausadoAlSalir) {
-        pausadoAlSalir = false;
-        reproducir();
-      }
+      aLaVista = entrada.intersectionRatio >= (aLaVista ? 0.15 : 0.45);
+      acompasar();
     },
-    { threshold: [0, 0.2, 0.55] },
+    { threshold: [0, 0.15, 0.45] },
   ).observe(sello);
-  document.addEventListener("visibilitychange", () => document.hidden && alSalir());
+  document.addEventListener("visibilitychange", acompasar);
 }

@@ -539,11 +539,20 @@
 /* ---------- Video del logo ---------- */
 
 .sello {
+  --proporcion: 16 / 9;
   position: relative;
-  /* Nunca menos de 48vw: con menos alto se cortaría el logo final. */
-  height: max(48vw, min(56.25vw, calc(100svh - var(--cabeza))));
-  overflow: clip;
-  background: #f4f2ee;
+  width: min(72vw, 1120px, (100svh - var(--cabeza) - 40px) * var(--proporcion));
+  aspect-ratio: var(--proporcion);
+  margin-inline: auto;
+}
+
+/* Los bordes se funden con el marfil para que no se vea un recuadro alrededor del logo. */
+.sello-cuadro {
+  position: absolute;
+  inset: 0;
+  --velo: transparent, rgb(0 0 0 / 0.14) 2%, rgb(0 0 0 / 0.5) 5%, rgb(0 0 0 / 0.86) 8%, #000 11%, #000 89%, rgb(0 0 0 / 0.86) 92%, rgb(0 0 0 / 0.5) 95%, rgb(0 0 0 / 0.14) 98%, transparent;
+  mask-image: linear-gradient(to right, var(--velo)), linear-gradient(var(--velo));
+  mask-composite: intersect;
 }
 
 .sello img,
@@ -555,13 +564,14 @@
   object-fit: cover;
 }
 
-/* Los bordes de arriba y de abajo se funden con el marfil de la página. */
-.sello::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(var(--ivory), transparent 14%, transparent 90%, var(--ivory));
-  pointer-events: none;
+/* El logo fijo se disuelve en el video cuando este ya puede correr. */
+.sello video {
+  opacity: 0;
+}
+
+.sello.listo video {
+  opacity: 1;
+  transition: opacity 500ms ease;
 }
 
 /* La invitación continúa el logo, así que no repite el emblema de fondo. */
@@ -583,10 +593,10 @@
 .sello-controles {
   position: absolute;
   z-index: 1;
-  inset: auto clamp(14px, 2.4vw, 34px) clamp(14px, 2.4vw, 30px);
+  right: 10px;
+  bottom: 10px;
   display: flex;
-  justify-content: flex-end;
-  gap: 10px;
+  gap: 2px;
 }
 
 .sello-controles[hidden] {
@@ -594,34 +604,50 @@
 }
 
 .sello-controles button {
-  min-height: 44px;
-  padding: 10px 18px;
-  border: 1px solid rgba(23, 51, 41, 0.28);
-  border-radius: 4px;
-  background: rgba(247, 243, 234, 0.88);
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
   color: var(--forest);
-  font: 600 14px var(--sans);
   cursor: pointer;
+}
+
+/* El disco marfil mantiene visible el ícono cuando pasa el verde por detrás. */
+.sello-controles svg {
+  box-sizing: content-box;
+  width: 20px;
+  height: 20px;
+  padding: 8px;
+  border-radius: 50%;
+  background: rgba(247, 243, 234, 0.86);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
   transition: background-color 250ms ease, color 250ms ease;
 }
 
-.sello-controles button:hover {
+.sello-controles button:hover svg {
   background: var(--forest);
   color: var(--ivory);
 }
 
+.sello:not(.corre) .icono-pausar,
+.sello.corre .icono-reproducir,
+.sello:not(.suena) .icono-suena,
+.sello.suena .icono-mudo {
+  display: none;
+}
+
 @media (max-width: 820px) {
   .sello {
-    height: max(106vw, min(125vw, calc(100svh - var(--cabeza))));
-  }
-
-  .sello-controles {
-    justify-content: space-between;
-  }
-
-  .sello-controles button:only-child,
-  .sello-controles [data-pausa][hidden] + button {
-    margin-left: auto;
+    --proporcion: 4 / 5;
+    width: min(100% - 2 * var(--margen), 560px, (100svh - var(--cabeza) - 24px) * var(--proporcion));
   }
 }
 
@@ -636,11 +662,7 @@
   }
 
   .sello-controles {
-    inset: auto 8px 4px;
-  }
-
-  .sello-controles button {
-    padding-inline: 12px;
-    font-size: 13px;
+    right: 2px;
+    bottom: 0;
   }
 }

@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#10251b" />
     <link rel="icon" href="assets/icons/logo-verde.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=senda-7" />
-    <link rel="stylesheet" href="assets/senda.css?v=senda-7" />
+    <link rel="stylesheet" href="styles.css?v=senda-8" />
+    <link rel="stylesheet" href="assets/senda.css?v=senda-8" />
   </head>
   <body>
     <a class="salto" href="#contenido">Ir al contenido</a>
@@ -155,14 +155,20 @@
       </section>
 
       <section class="sello" aria-label="Logo de Sendas de Gracia">
-        <picture>
-          <source media="(max-width: 820px)" srcset="assets/video/logo-fin-alto.webp" width="720" height="900" />
-          <img src="assets/video/logo-fin-ancho.webp" alt="Sendas de Gracia, Iglesia Bíblica" width="1440" height="810" loading="lazy" />
-        </picture>
-        <video muted playsinline preload="none" tabindex="-1" aria-hidden="true" hidden></video>
+        <div class="sello-cuadro">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/video/logo-fin-alto.webp" width="720" height="900" />
+            <img src="assets/video/logo-fin-ancho.webp" alt="Sendas de Gracia, Iglesia Bíblica" width="1440" height="810" loading="lazy" />
+          </picture>
+          <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </div>
         <div class="sello-controles" hidden>
-          <button type="button" data-pausa hidden>Pausar</button>
-          <button type="button" data-sonido>Ver con sonido</button>
+          <button type="button" data-pausa aria-label="Reproducir video">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icono-pausar" d="M9 5.5v13M15 5.5v13" /><path class="icono-reproducir" d="M8 5.2v13.6L18.6 12z" /></svg>
+          </button>
+          <button type="button" data-sonido aria-label="Activar sonido">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.6v4.8h3.4l4.6 3.9V5.7L7.4 9.6z" /><path class="icono-suena" d="M15.4 9.2a4 4 0 0 1 0 5.6M17.9 6.7a7.5 7.5 0 0 1 0 10.6" /><path class="icono-mudo" d="m15.8 9.6 4.8 4.8M20.6 9.6l-4.8 4.8" /></svg>
+          </button>
         </div>
       </section>
 
@@ -193,7 +199,7 @@
       </address>
     </footer>
 
-    <script src="assets/site.js?v=senda-7" defer></script>
-    <script src="assets/senda.js?v=senda-7" defer></script>
+    <script src="assets/site.js?v=senda-8" defer></script>
+    <script src="assets/senda.js?v=senda-8" defer></script>
   </body>
 </html>
