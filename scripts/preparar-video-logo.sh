@@ -28,10 +28,10 @@ marfil="lutrgb=r='min(val*247/234,247)':g='min(val*243/231,243)':b='min(val*234/
 rgb="scale=in_color_matrix=bt709:in_range=tv,format=gbrp"
 yuv="scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"
 
-filtro() { # $1: forma, $2: segundo del logo plano, $3: duración. El logo se queda 2 s, se desvanece y vuelve a empezar.
+filtro() { # $1: forma, $2: segundo del logo plano, $3: duración. El logo se queda 1 s más, se desvanece y vuelve a empezar.
   local fin medida=${1##*=}
-  fin=$(calc "$3 + 2 - 0.7")
-  echo "[0:v]hqdn3d=2:2:5:5,$1,split[a][b];[a]$grano,$rgb,$tono[escena];[b]$rgb,$marfil,format=gbrap,fade=t=in:st=$2:d=0.7:alpha=1[logo];color=0xF7F3EA:s=${medida/:/x}:r=30,format=gbrp[fondo];[escena][logo]overlay=format=gbrp:shortest=1,tpad=stop_mode=clone:stop_duration=2,format=gbrap,fade=t=in:d=0.5:alpha=1,fade=t=out:st=$fin:d=0.7:alpha=1[video];[fondo][video]overlay=format=gbrp:shortest=1,$yuv,setsar=1[v]"
+  fin=$(calc "$3 + 1 - 0.7")
+  echo "[0:v]hqdn3d=2:2:5:5,$1,split[a][b];[a]$grano,$rgb,$tono[escena];[b]$rgb,$marfil,format=gbrap,fade=t=in:st=$2:d=0.7:alpha=1[logo];color=0xF7F3EA:s=${medida/:/x}:r=30,format=gbrp[fondo];[escena][logo]overlay=format=gbrp:shortest=1,tpad=stop_mode=clone:stop_duration=1,format=gbrap,fade=t=in:d=0.5:alpha=1,fade=t=out:st=$fin:d=0.7:alpha=1[video];[fondo][video]overlay=format=gbrp:shortest=1,$yuv,setsar=1[v]"
 }
 
 total=$(ffprobe -v error -select_streams v -show_entries stream=duration -of csv=p=0 "$original")
