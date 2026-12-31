@@ -649,6 +649,11 @@
     --proporcion: 4 / 5;
     width: min(100% - 2 * var(--margen), 560px, (100svh - var(--cabeza) - 24px) * var(--proporcion));
   }
+
+  /* Aquí el nombre llega casi al borde: el difuminado lateral termina antes de tocarlo. */
+  .sello-cuadro {
+    mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent), linear-gradient(var(--velo));
+  }
 }
 
 @media (max-width: 359px) {
