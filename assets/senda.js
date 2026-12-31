@@ -209,7 +209,7 @@
 
 /* ---------- Video del logo: el final se repite en silencio; al activar el sonido corre el video completo ---------- */
 
-const VERSION_VIDEO = 9;
+const VERSION_VIDEO = 10;
 const sello = document.querySelector(".sello");
 if (sello) {
   const video = sello.querySelector("video");

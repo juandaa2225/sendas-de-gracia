@@ -546,15 +546,6 @@
   margin-inline: auto;
 }
 
-/* Los bordes se funden con el marfil para que no se vea un recuadro alrededor del logo. */
-.sello-cuadro {
-  position: absolute;
-  inset: 0;
-  --velo: transparent, rgb(0 0 0 / 0.14) 2%, rgb(0 0 0 / 0.5) 5%, rgb(0 0 0 / 0.86) 8%, #000 11%, #000 89%, rgb(0 0 0 / 0.86) 92%, rgb(0 0 0 / 0.5) 95%, rgb(0 0 0 / 0.14) 98%, transparent;
-  mask-image: linear-gradient(to right, var(--velo)), linear-gradient(var(--velo));
-  mask-composite: intersect;
-}
-
 .sello img,
 .sello video {
   position: absolute;
@@ -648,11 +639,6 @@
   .sello {
     --proporcion: 4 / 5;
     width: min(100% - 2 * var(--margen), 560px, (100svh - var(--cabeza) - 24px) * var(--proporcion));
-  }
-
-  /* Aquí el nombre llega casi al borde: el difuminado lateral termina antes de tocarlo. */
-  .sello-cuadro {
-    mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent), linear-gradient(var(--velo));
   }
 }
 

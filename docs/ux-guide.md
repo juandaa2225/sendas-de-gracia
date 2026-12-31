@@ -105,7 +105,7 @@ Video de fondo:
 Video del logo (cierre del inicio):
 
 - Al llegar corre solo el tramo final, en silencio, y se repite con un fundido al marfil. Al tocar la bocina empieza el video completo con sonido.
-- Va contenido, no a todo el ancho, con los bordes difuminados. Los controles son íconos con `aria-label`; el de pausa es obligatorio porque el video se repite.
+- Va contenido, no a todo el ancho, con borde nítido como las fotos. El script entibia la luz y lleva el fondo del logo final al marfil exacto de la página: no usar difuminados para esconder el recuadro. Los controles son íconos con `aria-label`; el de pausa es obligatorio porque el video se repite.
 - Se descarga al acercarse, nunca en la carga inicial. Si no puede reproducirse, hay movimiento reducido o ahorro de datos, queda la imagen del logo.
 - Para reemplazarlo: `scripts/preparar-video-logo.sh original.mp4` y subir `VERSION_VIDEO` en `assets/senda.js`.
 
