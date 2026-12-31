@@ -206,3 +206,96 @@
   });
   document.fonts?.ready.then(medir);
 }
+
+/* ---------- Video del logo: el final corre solo, en silencio y una vez; el completo, con sonido, solo si lo piden ---------- */
+
+const VERSION_VIDEO = 8;
+const sello = document.querySelector(".sello");
+if (sello) {
+  const video = sello.querySelector("video");
+  const pausa = sello.querySelector("[data-pausa]");
+  const sonido = sello.querySelector("[data-sonido]");
+  const forma = window.matchMedia("(max-width: 820px)").matches ? "alto" : "ancho";
+  const archivo = (nombre) => new URL(`video/logo-${nombre}?v=${VERSION_VIDEO}`, raizAssets).href;
+  const solo = !sinMovimiento && !navigator.connection?.saveData;
+  let conSonido = false;
+  let pausadoAlSalir = false;
+
+  // Si el video no se puede reproducir, queda la imagen del logo que está debajo.
+  const mostrarImagen = () => {
+    video.hidden = true;
+    rotular();
+  };
+  const reproducir = () => video.play().catch((error) => error.name !== "AbortError" && mostrarImagen());
+  const rotular = () => {
+    pausa.hidden = video.hidden || video.ended;
+    pausa.textContent = video.paused ? "Continuar" : "Pausar";
+    sonido.textContent = !conSonido || video.ended ? "Ver con sonido" : video.muted ? "Activar sonido" : "Silenciar";
+  };
+  ["play", "pause", "ended", "volumechange"].forEach((evento) => video.addEventListener(evento, rotular));
+  video.addEventListener("error", mostrarImagen);
+
+  pausa.addEventListener("click", () => {
+    pausadoAlSalir = false;
+    if (video.paused) reproducir();
+    else video.pause();
+  });
+  sonido.addEventListener("click", () => {
+    if (conSonido && !video.ended) {
+      video.muted = !video.muted;
+      return;
+    }
+    if (!conSonido) {
+      conSonido = true;
+      video.src = archivo(`completo-${forma}.mp4`);
+    }
+    video.hidden = false;
+    video.muted = false;
+    video.currentTime = 0;
+    reproducir();
+  });
+  sello.querySelector(".sello-controles").hidden = false;
+
+  // El tramo se descarga cuando la persona ya va llegando.
+  const cargarTramo = () => {
+    if (video.src) return;
+    video.poster = archivo(`inicio-${forma}.webp`);
+    video.preload = "auto";
+    video.src = archivo(`tramo-${forma}.mp4`);
+    video.hidden = false;
+  };
+  if (solo) {
+    const cerca = new IntersectionObserver(
+      ([entrada]) => {
+        if (!entrada.isIntersecting) return;
+        cerca.disconnect();
+        cargarTramo();
+      },
+      { rootMargin: "120% 0px" },
+    );
+    cerca.observe(sello);
+  }
+
+  let visto = false;
+  const alSalir = () => {
+    if (video.paused || video.ended) return;
+    pausadoAlSalir = true;
+    video.pause();
+  };
+  new IntersectionObserver(
+    ([entrada]) => {
+      const centrado = entrada.intersectionRatio >= 0.55;
+      if (entrada.intersectionRatio < 0.2) alSalir();
+      else if (centrado && solo && !visto && !conSonido) {
+        visto = true;
+        cargarTramo();
+        reproducir();
+      } else if (centrado && pausadoAlSalir) {
+        pausadoAlSalir = false;
+        reproducir();
+      }
+    },
+    { threshold: [0, 0.2, 0.55] },
+  ).observe(sello);
+  document.addEventListener("visibilitychange", () => document.hidden && alSalir());
+}
