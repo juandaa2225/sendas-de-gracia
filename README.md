@@ -18,6 +18,7 @@ Sitio web estático para la iglesia Sendas de Gracia. El repo busca mantenerse s
 - `assets/data/sermons.json`: archivo de predicaciones. Sus títulos y pasajes se pueden corregir a mano; la actualización solo agrega mensajes nuevos.
 - `assets/fonts/`: tipografías servidas desde el propio sitio.
 - `assets/images/web/`: fotos en WebP y dos tamaños; las páginas solo usan estas.
+- `assets/video/`: video del logo para el inicio, generado con `scripts/preparar-video-logo.sh`.
 - `assets/icons/` y `assets/images/`: recursos visuales usados por el sitio.
 - `scripts/update-youtube-feed.mjs`: actualiza el JSON de predicaciones.
 - `docs/`: guía de diseño y notas de setup para agentes.

@@ -102,6 +102,12 @@ Video de fondo:
 - No debe competir con el título, distraer durante la lectura ni ocultar el primer CTA.
 - Siempre debe tener imagen de respaldo y respetar `prefers-reduced-motion`.
 
+Video del logo (cierre del inicio):
+
+- Al llegar corre solo el tramo final, sin sonido y una vez. El video completo con sonido solo empieza si la persona toca "Ver con sonido".
+- Se descarga al acercarse, nunca en la carga inicial. Si no puede reproducirse, hay movimiento reducido o ahorro de datos, queda la imagen del logo.
+- Para reemplazarlo: `scripts/preparar-video-logo.sh original.mp4` y subir `VERSION_VIDEO` en `assets/senda.js`.
+
 Accesibilidad obligatoria:
 
 - Respetar `prefers-reduced-motion: reduce`.
